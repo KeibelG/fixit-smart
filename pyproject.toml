@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixit-smart"
+version = "0.1.0"
+description = "FixIt Smart: módulos de IA con TensorFlow para FixIt"
+requires-python = ">=3.13"
+dependencies = [
+    "tensorflow>=2.20",
+    "streamlit",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["fixit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
