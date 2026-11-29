@@ -1,0 +1,6 @@
+# Dataset fingerprints are hashed byte by byte: never convert line endings.
+*.csv -text
+*.keras binary
+*.png binary
+*.ico binary
+*.pdf binary
