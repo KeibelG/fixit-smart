@@ -1,0 +1,31 @@
+{
+  "test": {
+    "samples": 184,
+    "mae": 1.7745,
+    "rmse": 2.4295,
+    "r2": 0.9821
+  },
+  "validation": {
+    "samples": 176,
+    "mae": 1.8955,
+    "rmse": 2.5129,
+    "r2": 0.9773
+  },
+  "test_mae_by_category": {
+    "plomeria": 1.7731,
+    "electricidad": 1.8331,
+    "electrodomesticos": 2.165,
+    "reparaciones_menores": 1.3271
+  },
+  "baseline_median": {
+    "value_usd": 40.0,
+    "test_mae": 14.644
+  },
+  "goal": {
+    "mae_at_most_usd": 8.0,
+    "mae_met": true,
+    "beats_baseline": true
+  },
+  "invalid_predictions_on_test": 0,
+  "latency_ms": 1.3
+}

@@ -1,0 +1,24 @@
+{
+  "dataset_sha256": "d2bb0cd9fadac6b02d64848f3ce7e66f88e62a8f6460bae90156e4bbbab6b6de",
+  "split_sizes": {
+    "train": 840,
+    "validation": 176,
+    "test": 184
+  },
+  "epochs_run": 60,
+  "best_epoch": 50,
+  "best_val_mae": 1.8955,
+  "hyperparameters": {
+    "seed": 42,
+    "hidden_units": [
+      64,
+      32
+    ],
+    "learning_rate": 0.001,
+    "max_epochs": 100,
+    "batch_size": 32,
+    "early_stopping_patience": 10,
+    "loss": "mean_absolute_error"
+  },
+  "tensorflow_version": "2.21.0"
+}
