@@ -142,3 +142,13 @@ def test_duration_inside_the_new_range_is_kept() -> None:
     app = fill(open_estimator(), "plomeria", "fuga", 60)
     app.selectbox(key="est_repair").set_value("tuberia").run()
     assert app.session_state["est_duration"] == 60
+
+
+def test_fields_unlock_after_choosing_a_category() -> None:
+    app = open_estimator()
+    for key in ("est_repair", "est_complexity", "est_urgency", "est_duration"):
+        assert app.selectbox(key=key).disabled, key
+    app.selectbox(key="est_category").set_value("plomeria").run()
+    for key in ("est_repair", "est_complexity", "est_urgency"):
+        assert not app.selectbox(key=key).disabled, key
+    assert app.selectbox(key="est_duration").disabled

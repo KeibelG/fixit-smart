@@ -4,6 +4,8 @@
 
   const root = document.documentElement;
   const ease = "cubic-bezier(0.22, 1, 0.36, 1)";
+  const duration = 420;
+  const baseWidth = 100;
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const cssPixels = (name) => parseFloat(getComputedStyle(root).getPropertyValue(name)) || 0;
@@ -14,13 +16,55 @@
   };
 
   // Streamlit rebuilds the active nav item on every page switch, so the green
-  // line is drawn once here and slid from the previous item to the new one.
+  // line is a single fixed element that moves between items. It only animates
+  // transform, which runs on the compositor and is not slowed down while the
+  // new page renders, and it starts on click instead of waiting for the server.
   let indicator = null;
-  let previous = null;
+  let current = null;
   let observed = null;
-  const resizeObserver = new ResizeObserver(() => placeIndicator(false));
+  let pendingName = null;
+  const resizeObserver = new ResizeObserver(() => syncToActive(false));
 
-  const placeIndicator = (animate) => {
+  const ensureIndicator = () => {
+    if (indicator) return indicator;
+    indicator = document.createElement("div");
+    indicator.className = "fx-nav-indicator";
+    indicator.style.width = baseWidth + "px";
+    document.body.appendChild(indicator);
+    root.classList.add("fx-js-nav");
+    return indicator;
+  };
+
+  const transformFor = (target) => `translate3d(${target.left}px, 0, 0) scaleX(${target.width / baseWidth})`;
+
+  const measure = (element) => {
+    const box = element.getBoundingClientRect();
+    if (!box.width) return null;
+    const height = cssPixels("--fx-underline-h");
+    const reference = document.querySelector(".fx-nav__item--active") || element;
+    return {
+      name: element.textContent.trim(),
+      left: box.left,
+      width: box.width,
+      top: reference.getBoundingClientRect().bottom - cssPixels("--fx-underline-bottom") - height,
+      height,
+    };
+  };
+
+  const moveTo = (target, animate) => {
+    const bar = ensureIndicator();
+    bar.style.top = target.top + "px";
+    bar.style.height = target.height + "px";
+    const to = transformFor(target);
+    if (animate && current && current.name !== target.name && !reduceMotion) {
+      bar.getAnimations().forEach((animation) => animation.cancel());
+      bar.animate([{ transform: transformFor(current) }, { transform: to }], { duration, easing: ease });
+    }
+    bar.style.transform = to;
+    current = target;
+  };
+
+  const syncToActive = (animate) => {
     const active = document.querySelector(".fx-nav__item--active");
     if (!active) return;
     if (observed !== active) {
@@ -30,40 +74,29 @@
       if (nav) nav.querySelectorAll("p, .fx-nav__item").forEach((item) => resizeObserver.observe(item));
       observed = active;
     }
-    const box = active.getBoundingClientRect();
-    if (!box.width) return;
-    const pad = parseFloat(getComputedStyle(active).paddingLeft) || 0;
-    const height = cssPixels("--fx-underline-h");
-    const target = {
-      name: active.textContent,
-      left: box.left + pad,
-      width: box.width - 2 * pad,
-      top: box.bottom - cssPixels("--fx-underline-bottom") - height,
-      height,
-    };
-
-    if (!indicator) {
-      indicator = document.createElement("div");
-      indicator.className = "fx-nav-indicator";
-      document.body.appendChild(indicator);
-      root.classList.add("fx-js-nav");
+    const target = measure(active);
+    if (!target) return;
+    if (pendingName === target.name) {
+      pendingName = null;
+      const aligned = current && Math.abs(current.left - target.left) < 1 && Math.abs(current.width - target.width) < 1;
+      if (!aligned) moveTo(target, false);
+      return;
     }
-    indicator.style.left = target.left + "px";
-    indicator.style.top = target.top + "px";
-    indicator.style.width = target.width + "px";
-    indicator.style.height = target.height + "px";
-
-    if (animate && previous && previous.name !== target.name && !reduceMotion) {
-      indicator.animate(
-        [
-          { left: previous.left + "px", width: previous.width + "px" },
-          { left: target.left + "px", width: target.width + "px" },
-        ],
-        { duration: 480, easing: ease },
-      );
-    }
-    previous = target;
+    moveTo(target, animate);
   };
+
+  document.addEventListener(
+    "click",
+    (event) => {
+      const link = event.target.closest(".st-key-fx_nav [data-testid='stPageLink-NavLink']");
+      if (!link) return;
+      const target = measure(link.querySelector("p") || link);
+      if (!target) return;
+      pendingName = target.name;
+      moveTo(target, true);
+    },
+    true,
+  );
 
   // The price counts up from zero each time a new estimate is shown.
   const animatePrices = () => {
@@ -78,9 +111,9 @@
         return;
       }
       const start = performance.now();
-      const duration = 900;
+      const countDuration = 900;
       const step = (now) => {
-        const progress = Math.min(1, (now - start) / duration);
+        const progress = Math.min(1, (now - start) / countDuration);
         const eased = 1 - Math.pow(1 - progress, 4);
         element.textContent = progress < 1 ? formatUsd(value * eased) : finalText;
         if (progress < 1) requestAnimationFrame(step);
@@ -95,7 +128,7 @@
     scheduled = true;
     requestAnimationFrame(() => {
       scheduled = false;
-      placeIndicator(true);
+      syncToActive(true);
       animatePrices();
     });
   };
@@ -106,7 +139,7 @@
     attributes: true,
     attributeFilter: ["class", "data-amount", "data-run"],
   });
-  window.addEventListener("resize", () => placeIndicator(false));
-  if (document.fonts) document.fonts.ready.then(() => placeIndicator(false));
+  window.addEventListener("resize", () => syncToActive(false));
+  if (document.fonts) document.fonts.ready.then(() => syncToActive(false));
   refresh();
 })();

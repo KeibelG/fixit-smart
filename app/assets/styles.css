@@ -194,9 +194,12 @@ footer,
 
 .fx-nav-indicator {
   position: fixed;
+  left: 0;
   z-index: 1000;
   border-radius: 3px;
   background: var(--fx-green);
+  transform-origin: 0 50%;
+  will-change: transform;
   pointer-events: none;
 }
 

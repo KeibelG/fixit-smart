@@ -179,6 +179,7 @@ with form_column:
                 options=COMPLEXITY_LEVELS,
                 format_func=COMPLEXITY_NAMES.get,
                 key=COMPLEXITY_KEY,
+                disabled=not category,
                 filter_mode=None,
             )
         with urgency_column:
@@ -187,6 +188,7 @@ with form_column:
                 options=URGENCY_LEVELS,
                 format_func=URGENCY_NAMES.get,
                 key=URGENCY_KEY,
+                disabled=not category,
                 filter_mode=None,
             )
 
