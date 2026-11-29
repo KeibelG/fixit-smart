@@ -1,1 +1,859 @@
 texto,categoria,grupo,origen
+El grifo de la cocina gotea toda la noche.,plomeria,plo-001,simulado
+el grifo de la cocina gotea toda la noche,plomeria,plo-001,simulado_variante
+El lavaplatos está tapado y el agua no baja.,plomeria,plo-002,simulado
+"buen dia, el lavaplatos esta tapado y el agua no baja.",plomeria,plo-002,simulado_variante
+"La poceta no descarga bien, hay que echarle un tobo de agua.",plomeria,plo-003,simulado
+"La poceta no descarga bien, hay que echarle un tobo de agua, necesito un tecnico",plomeria,plo-003,simulado_variante
+Se rompió un tubo debajo del lavamanos y está botando agua.,plomeria,plo-004,simulado
+"disculpe, se rompió un tubo debajo del lavamanos y está botando agua porfa",plomeria,plo-004,simulado_variante
+La llave de la ducha no cierra completamente.,plomeria,plo-005,simulado
+"epa, la yave de la ducha no cierra completamente, necesito un tecnico",plomeria,plo-005,simulado_variante
+El tanque de la poceta se queda llenando y no para.,plomeria,plo-006,simulado
+"el tanque de la poceta se queda llenando y no para, gracias",plomeria,plo-006,simulado_variante
+Hay una filtración en la pared del baño que está mojando el cuarto de al lado.,plomeria,plo-007,simulado
+Hay una filtracion en la pared del baño q ta mojando el cuarto de al lado,plomeria,plo-007,simulado_variante
+"El desagüe de la ducha está tapado, se empoza el agua.",plomeria,plo-008,simulado
+"buenas, el desague de la ducha esta tapado, se empoza el agua.",plomeria,plo-008,simulado_variante
+Sale muy poca presión de agua en todas las llaves de la casa.,plomeria,plo-009,simulado
+Sale muy poca presión de agua en todas las llaves de la casa porfa,plomeria,plo-009,simulado_variante
+El sifón del lavaplatos está goteando y dejó un charco en el gabinete.,plomeria,plo-010,simulado
+"disculpe, el sifón del lavaplatos está goteando y dejó un charco en el gabinete porfa",plomeria,plo-010,simulado_variante
+Huele a cloaca en el baño principal.,plomeria,plo-011,simulado
+"Huele a cloaca en el baño principal, gracias",plomeria,plo-011,simulado_variante
+La tubería del patio reventó y se está botando el agua de la calle.,plomeria,plo-012,simulado
+la tubería del patio reventó y se ta botando el agua de la calle.,plomeria,plo-012,simulado_variante
+Necesito cambiar la grifería del lavamanos porque está muy vieja y gotea.,plomeria,plo-013,simulado
+nesesito cambiar la griferia del lavamanos porque esta muy vieja y gotea.,plomeria,plo-013,simulado_variante
+La poceta se tapó y se desborda cuando bajo la palanca.,plomeria,plo-014,simulado
+"hola, la poceta se tapó y se desborda cuando bajo la palanca, ayuda",plomeria,plo-014,simulado_variante
+El hidroneumático prende y apaga a cada rato y el agua sale con poca fuerza.,plomeria,plo-015,simulado
+El hidroneumatico prende y apaga a cada rato y el agua sale con poca fuerza.,plomeria,plo-015,simulado_variante
+Se mete el agua por la base de la poceta y moja todo el piso.,plomeria,plo-016,simulado
+Se mete el agua por la base de la poceta y moja to el piso urgente,plomeria,plo-016,simulado_variante
+La manguera de la lavadora está conectada a una llave que bota agua por la rosca.,plomeria,plo-017,simulado
+"buenas tardes, la manguera de la lavadora está conectada a una llave que bota agua por la rosca.",plomeria,plo-017,simulado_variante
+El tanque de agua de la azotea se está rebosando.,plomeria,plo-018,simulado
+"hola, el tanque de agua de la azotea se ta rebosando",plomeria,plo-018,simulado_variante
+El drenaje del patio no traga cuando llueve y se inunda.,plomeria,plo-019,simulado
+el drenaje del patio no traga cuando llueve y se inunda,plomeria,plo-019,simulado_variante
+Escucho agua corriendo dentro de la pared aunque todo está cerrado.,plomeria,plo-020,simulado
+Escucho agua corriendo dentro de la pared aunque to ta cerrado.,plomeria,plo-020,simulado_variante
+"Llegó un recibo de agua altísimo, creo que hay una fuga escondida.",plomeria,plo-021,simulado
+Llego un recibo de agua altisimo creo que ai una fuga escondida,plomeria,plo-021,simulado_variante
+Quiero instalar un lavamanos nuevo en el baño de visitas.,plomeria,plo-022,simulado
+"epa, quiero instalar un lavamanos nuevo en el baño de visitas q hago",plomeria,plo-022,simulado_variante
+La regadera está tapada con sarro y sale el agua para todos lados.,plomeria,plo-023,simulado
+"epa, la regadera esta tapada con sarro y sale el agua para todos lados porfa",plomeria,plo-023,simulado_variante
+El lavaplatos huele mal y tarda mucho en desaguar.,plomeria,plo-024,simulado
+"epa, el lavaplatos uele mal y tarda mucho en desaguar",plomeria,plo-024,simulado_variante
+Se partió la llave de paso principal y no puedo cortar el agua.,plomeria,plo-025,simulado
+Se partió la llave de paso principal y no puedo cortar el agua q hago,plomeria,plo-025,simulado_variante
+"Hay humedad en el techo del baño de abajo, creo que es la tubería del baño de arriba.",plomeria,plo-026,simulado
+"Hay humedad en el techo del baño de abajo, creo q es la tuberia del baño de arriba.",plomeria,plo-026,simulado_variante
+El flotante del tanque está dañado y el agua no deja de entrar.,plomeria,plo-027,simulado
+"epa, el flotante del tanque ta dañado y el agua no deja de entrar",plomeria,plo-027,simulado_variante
+La llave del jardín no cierra y está botando agua día y noche.,plomeria,plo-028,simulado
+La llave del jardín no cierra y está botando agua día y noche urgente,plomeria,plo-028,simulado_variante
+"Necesito destapar la cañería de la cocina, se acumuló mucha grasa.",plomeria,plo-029,simulado
+"nesesito destapar la cañeria de la cosina, se acumulo mucha grasa",plomeria,plo-029,simulado_variante
+La tubería de PVC del lavadero se despegó en la unión.,plomeria,plo-030,simulado
+La tuberia de PVC del lavadero se despegó en la unión porfa,plomeria,plo-030,simulado_variante
+El inodoro se mueve porque está flojo y sale agua por abajo.,plomeria,plo-031,simulado
+el inodoro se mueve porque está flojo y sale agua por abajo,plomeria,plo-031,simulado_variante
+Al bajar la cadena la poceta hace un ruido feo y tarda en llenarse.,plomeria,plo-032,simulado
+"disculpe, al bajar la cadena la poceta hace un ruido feo y tarda en llenarse.",plomeria,plo-032,simulado_variante
+Se está saliendo el agua por la rejilla del baño cuando uso la lavadora.,plomeria,plo-033,simulado
+Se esta saliendo el agua por la rejilla del baño cuando uso la lavadora.,plomeria,plo-033,simulado_variante
+La tubería de agua fría del baño está sudando y gotea.,plomeria,plo-034,simulado
+La tuberia de agua fria del baño esta sudando y gotea urgente,plomeria,plo-034,simulado_variante
+El agua sale de color marrón por las llaves del baño.,plomeria,plo-035,simulado
+El agua sale de color marrón por las llaves del baño urgente,plomeria,plo-035,simulado_variante
+La bomba de agua llena el tanque pero la ducha casi no tiene presión.,plomeria,plo-036,simulado
+"La bomba de agua llena el tanque pero la ducha casi no tiene presion, gracias",plomeria,plo-036,simulado_variante
+Quiero cambiar las tuberías galvanizadas viejas por tubos nuevos.,plomeria,plo-037,simulado
+buen dia quiero cambiar las tuberías galvanizadas viejas por tubos nuevos,plomeria,plo-037,simulado_variante
+El grifo del fregadero da vueltas y vueltas y no cierra.,plomeria,plo-038,simulado
+"buenas, el grifo del fregadero da vueltas y vueltas y no cierra urgente",plomeria,plo-038,simulado_variante
+La pared de la cocina está mojada detrás del lavaplatos.,plomeria,plo-039,simulado
+La pared de la cocina esta mojada detras del lavaplatos,plomeria,plo-039,simulado_variante
+El bidet tiene una fuga en la llave.,plomeria,plo-040,simulado
+"hola, el bidet tiene una fuga en la llave porfa",plomeria,plo-040,simulado_variante
+El lavamanos se tapó con pelo y el agua no baja.,plomeria,plo-041,simulado
+el lavamanos se tapo con pelo y el agua no baja.,plomeria,plo-041,simulado_variante
+Hay una mancha de agua que crece en el techo debajo del baño.,plomeria,plo-042,simulado
+ai una mancha de agua que crece en el techo debajo del baño.,plomeria,plo-042,simulado_variante
+La tanquilla de la entrada está rebosada y huele horrible.,plomeria,plo-043,simulado
+"buen dia, la tanquilla de la entrada está rebosada y huele horrible",plomeria,plo-043,simulado_variante
+Me cayó un objeto en la poceta y ahora está trancada.,plomeria,plo-044,simulado
+"buen dia, me cayo un objeto en la poceta y ahora esta trancada q hago",plomeria,plo-044,simulado_variante
+La llave mezcladora de la ducha solo sale agua fría.,plomeria,plo-045,simulado
+"hola, la llave mezcladora de la ducha solo sale agua fria.",plomeria,plo-045,simulado_variante
+Necesito instalar una llave de paso para la lavadora.,plomeria,plo-046,simulado
+Necesito instalar una llave de paso pa la lavadora.,plomeria,plo-046,simulado_variante
+El tubo flexible del lavamanos se reventó.,plomeria,plo-047,simulado
+buen dia el tubo flexible del lavamanos se reventó.,plomeria,plo-047,simulado_variante
+El agua del tanque bajo se está perdiendo por una grieta.,plomeria,plo-048,simulado
+el agua del tanque bajo se esta perdiendo por una grieta.,plomeria,plo-048,simulado_variante
+Las tuberías suenan muy duro cuando abro el agua.,plomeria,plo-049,simulado
+"disculpe, las tuberias suenan muy duro cuando abro el agua.",plomeria,plo-049,simulado_variante
+La poceta tiene una grieta y bota agua al descargar.,plomeria,plo-050,simulado
+"buenas tardes, la poceta tiene una grieta y bota agua al descargar",plomeria,plo-050,simulado_variante
+El lavaplatos tiene fuga en la conexión de abajo.,plomeria,plo-051,simulado
+"epa, el lavaplatos tiene fuga en la conexión de abajo.",plomeria,plo-051,simulado_variante
+Hay que cambiar el empaque de la llave de la cocina porque gotea.,plomeria,plo-052,simulado
+hay q cambiar el empaque de la llave de la cocina xq gotea urgente,plomeria,plo-052,simulado_variante
+La ducha drena muy lento y el agua llega hasta los tobillos.,plomeria,plo-053,simulado
+"epa, la ducha drena muy lento y el agua llega hasta los tobillos.",plomeria,plo-053,simulado_variante
+Se está filtrando agua por el piso del baño de arriba hacia la sala.,plomeria,plo-054,simulado
+"epa, se está filtrando agua por el piso del baño de arriba hacia la sala, ayuda",plomeria,plo-054,simulado_variante
+Necesito instalar un calentador de paso y conectar las tuberías de agua.,plomeria,plo-055,simulado
+nesesito instalar un calentador de paso y conectar las tuberias de agua,plomeria,plo-055,simulado_variante
+La bajante del techo está rota y el agua cae por la fachada.,plomeria,plo-056,simulado
+la bajante del techo ta rota y el agua cae por la fachada.,plomeria,plo-056,simulado_variante
+La lavadora bota el agua al piso porque el desagüe de la pared está tapado.,plomeria,plo-057,simulado
+"la lavadora bota el agua al piso porque el desagüe de la pared está tapado, necesito un tecnico",plomeria,plo-057,simulado_variante
+Quiero colocar una poceta nueva en el baño.,plomeria,plo-058,simulado
+quiero colocar una poceta nueva en el baño urgente,plomeria,plo-058,simulado_variante
+Se rompió el tubo que va al tanque de la poceta.,plomeria,plo-059,simulado
+Se rompio el tubo q va al tanque de la poceta.,plomeria,plo-059,simulado_variante
+Hay un charco permanente al lado del medidor de agua.,plomeria,plo-060,simulado
+Hay un charco permanente al lado del medidor de agua q hago,plomeria,plo-060,simulado_variante
+Cuando llueve se devuelve el agua por las rejillas del patio.,plomeria,plo-061,simulado
+"disculpe, cuando llueve se devuelve el agua por las rejillas del patio gracias",plomeria,plo-061,simulado_variante
+El agua de la cocina sale con aire y a chorros.,plomeria,plo-062,simulado
+El agua de la cosina sale con aire y a chorros,plomeria,plo-062,simulado_variante
+El tapón del lavamanos se quedó trabado y no drena.,plomeria,plo-063,simulado
+El tapon del lavamanos se quedo trabado y no drena.,plomeria,plo-063,simulado_variante
+La llave de la lavadora gotea constantemente.,plomeria,plo-064,simulado
+"epa, la llave de la lavadora gotea constantemente porfa",plomeria,plo-064,simulado_variante
+Se formó una gotera en el baño porque se rompió una tubería del techo.,plomeria,plo-065,simulado
+se formo una gotera en el baño porque se rompio una tuberia del techo q hago,plomeria,plo-065,simulado_variante
+El lavaplatos de la cocina se devuelve con agua sucia.,plomeria,plo-066,simulado
+el lavaplatos de la cocina se devuelve con agua sucia,plomeria,plo-066,simulado_variante
+Necesito revisar por qué el tanque de agua se vacía tan rápido.,plomeria,plo-067,simulado
+Necesito revisar por qué el tanque de agua se vacía tan rápido,plomeria,plo-067,simulado_variante
+La poceta hace burbujas cuando uso el lavamanos.,plomeria,plo-068,simulado
+La poceta ase burbujas cuando uso el lavamanos.,plomeria,plo-068,simulado_variante
+La tubería de la ducha está tapada y no sale casi agua.,plomeria,plo-069,simulado
+la tubería de la ducha ta tapada y no sale casi agua urgente,plomeria,plo-069,simulado_variante
+Se aflojó la llave del lavamanos y gira toda la pieza.,plomeria,plo-070,simulado
+se aflojo la llave del lavamanos y gira toda la pieza.,plomeria,plo-070,simulado_variante
+Hay una fuga en la tubería de la entrada de la casa.,plomeria,plo-071,simulado
+ai una fuga en la tuberia de la entrada de la casa urgente,plomeria,plo-071,simulado_variante
+Quiero reemplazar el sifón del lavamanos que está oxidado.,plomeria,plo-072,simulado
+"buenas, quiero reemplazar el sifón del lavamanos que está oxidado porfa",plomeria,plo-072,simulado_variante
+El agua no llega al segundo piso de la casa.,plomeria,plo-073,simulado
+el agua no llega al segundo piso de la casa,plomeria,plo-073,simulado_variante
+Sale agua por debajo del gabinete del baño.,plomeria,plo-074,simulado
+"Sale agua por debajo del gabinete del baño, gracias",plomeria,plo-074,simulado_variante
+Se reventó la manguera de la poceta en la madrugada.,plomeria,plo-075,simulado
+se reventó la manguera de la poceta en la madrugada porfa,plomeria,plo-075,simulado_variante
+El desagüe de la terraza está tapado con hojas.,plomeria,plo-076,simulado
+El desagüe de la terraza está tapado con hojas porfa,plomeria,plo-076,simulado_variante
+El grifo del baño suelta un chorrito aunque esté cerrado.,plomeria,plo-077,simulado
+"buenas, el grifo del baño suelta un chorrito aunque este cerrado",plomeria,plo-077,simulado_variante
+La tubería del lavaplatos tiene una grieta y moja el piso.,plomeria,plo-078,simulado
+la tuberia del lavaplatos tiene una grieta y moja el piso.,plomeria,plo-078,simulado_variante
+La ducha no tiene presión y el agua sale en hilitos.,plomeria,plo-079,simulado
+"buenas, la ducha no tiene presión y el agua sale en hilitos.",plomeria,plo-079,simulado_variante
+"Necesito destapar la cloaca, se están devolviendo las aguas negras.",plomeria,plo-080,simulado
+"nesesito destapar la cloaca, se están devolviendo las aguas negras urgente",plomeria,plo-080,simulado_variante
+El tanque de la poceta suda y gotea todo el tiempo.,plomeria,plo-081,simulado
+"buenas, el tanque de la poceta suda y gotea todo el tiempo",plomeria,plo-081,simulado_variante
+Hay agua acumulándose detrás de la poceta.,plomeria,plo-082,simulado
+ai agua acumulándose detrás de la poceta.,plomeria,plo-082,simulado_variante
+La válvula de la ducha está pegada y no regula el agua.,plomeria,plo-083,simulado
+"epa, la valvula de la ducha esta pegada y no regula el agua",plomeria,plo-083,simulado_variante
+Quiero instalar un filtro de agua en la tubería de la cocina.,plomeria,plo-084,simulado
+Quiero instalar un filtro de agua en la tuberia de la cocina.,plomeria,plo-084,simulado_variante
+Las llaves del lavamanos están oxidadas y botan agua.,plomeria,plo-085,simulado
+Las llaves del lavamanos están oxidadas y botan agua,plomeria,plo-085,simulado_variante
+El agua del lavaplatos tarda horas en bajar.,plomeria,plo-086,simulado
+"buen dia, el agua del lavaplatos tarda horas en bajar.",plomeria,plo-086,simulado_variante
+Se rompió la tubería que conecta el tanque con la bomba.,plomeria,plo-087,simulado
+Se rompió la tuberia que conecta el tanque con la bomba,plomeria,plo-087,simulado_variante
+Hay olor a aguas negras saliendo del desagüe de la cocina.,plomeria,plo-088,simulado
+"Hay olor a aguas negras saliendo del desagüe de la cocina, gracias",plomeria,plo-088,simulado_variante
+La pared exterior siempre está húmeda por una tubería rota.,plomeria,plo-089,simulado
+La pare exterior siempre ta húmeda por una tuberia rota urgente,plomeria,plo-089,simulado_variante
+La poceta no tiene agua en el tanque.,plomeria,plo-090,simulado
+la poceta no tiene agua en el tanque nesesito un tecnico,plomeria,plo-090,simulado_variante
+Se taparon los desagües de los dos baños al mismo tiempo.,plomeria,plo-091,simulado
+buenas se taparon los desagües de los dos baños al mismo tiempo necesito un tecnico,plomeria,plo-091,simulado_variante
+Necesito cambiar el tubo de la ducha porque está picado.,plomeria,plo-092,simulado
+buenas necesito cambiar el tubo de la ducha porque está picado,plomeria,plo-092,simulado_variante
+La llave de arresto debajo del lavaplatos está botando agua.,plomeria,plo-093,simulado
+buen dia la llave de arresto debajo del lavaplatos está botando agua,plomeria,plo-093,simulado_variante
+El agua se sale por arriba del tanque de la poceta.,plomeria,plo-094,simulado
+"epa, el agua se sale por arriba del tanque de la poceta ayuda",plomeria,plo-094,simulado_variante
+Instalar una ducha nueva en el baño de servicio.,plomeria,plo-095,simulado
+Instalar una ducha nueva en el baño de servicio necesito un tecnico,plomeria,plo-095,simulado_variante
+La tubería del baño está goteando hacia el apartamento de abajo.,plomeria,plo-096,simulado
+La tuberia del baño ta goteando hacia el apartamento de abajo.,plomeria,plo-096,simulado_variante
+El lavadero está tapado y huele a podrido.,plomeria,plo-097,simulado
+el lavadero esta tapado y uele a podrido,plomeria,plo-097,simulado_variante
+Se rompió la conexión del calentador y está botando agua.,plomeria,plo-098,simulado
+disculpe se rompió la conexión del calentador y ta votando agua.,plomeria,plo-098,simulado_variante
+El agua de la poceta queda corriendo sin parar.,plomeria,plo-099,simulado
+el agua de la poceta queda corriendo sin parar,plomeria,plo-099,simulado_variante
+La fregadera está obstruida y no traga nada.,plomeria,plo-100,simulado
+la fregadera ta obstruida y no traga na,plomeria,plo-100,simulado_variante
+El tomacorriente de la sala no funciona.,electricidad,ele-001,simulado
+El tomacorriente de la sala no funciona porfa,electricidad,ele-001,simulado_variante
+Se va la luz en el cuarto cada vez que prendo el aire acondicionado.,electricidad,ele-002,simulado
+"Se va la luz en el cuarto cada vez q prendo el aire acondicionado, gracias",electricidad,ele-002,simulado_variante
+El breaker de la cocina se bota a cada rato.,electricidad,ele-003,simulado
+buenas el breker de la cocina se vota a cada rato.,electricidad,ele-003,simulado_variante
+Un bombillo del pasillo parpadea todo el tiempo.,electricidad,ele-004,simulado
+"disculpe, un bombillo del pasillo parpadea to el tiempo.",electricidad,ele-004,simulado_variante
+Salió chispa del enchufe cuando conecté el cargador.,electricidad,ele-005,simulado
+"buenas, salió chispa del enchufe cuando conecté el cargador.",electricidad,ele-005,simulado_variante
+El interruptor del baño está flojo y a veces no prende la luz.,electricidad,ele-006,simulado
+"buen dia, el interruptor del baño está flojo y a veces no prende la luz",electricidad,ele-006,simulado_variante
+Huele a cable quemado cerca del tablero eléctrico.,electricidad,ele-007,simulado
+"disculpe, uele a cable quemado cerca del tablero eléctrico, necesito un tecnico",electricidad,ele-007,simulado_variante
+Necesito instalar un tomacorriente nuevo en la habitación.,electricidad,ele-008,simulado
+"buenas tardes, necesito instalar un tomacorriente nuevo en la habitación.",electricidad,ele-008,simulado_variante
+La mitad de la casa se quedó sin luz y la otra mitad sí tiene.,electricidad,ele-009,simulado
+La mitad de la casa se quedó sin luz y la otra mitad sí tiene q hago,electricidad,ele-009,simulado_variante
+El cable de la lámpara del techo está pelado.,electricidad,ele-010,simulado
+buenas el cable de la lámpara del techo está pelado,electricidad,ele-010,simulado_variante
+Quiero cambiar todas las luces de la casa por bombillos LED.,electricidad,ele-011,simulado
+"Quiero cambiar todas las luces de la casa por bombillos LED, ayuda",electricidad,ele-011,simulado_variante
+El tomacorriente está derretido y negro por dentro.,electricidad,ele-012,simulado
+El tomacorriente esta derretido y negro por dentro.,electricidad,ele-012,simulado_variante
+Cuando llueve se bota el breaker principal.,electricidad,ele-013,simulado
+Cuando llueve se bota el breaker principal,electricidad,ele-013,simulado_variante
+El ventilador de techo no prende aunque le llega corriente al interruptor.,electricidad,ele-014,simulado
+"buenas tardes, el ventilador de techo no prende aunque le llega corriente al interruptor.",electricidad,ele-014,simulado_variante
+Me da corriente cuando toco la reja de la casa.,electricidad,ele-015,simulado
+"epa, me da corriente cuando toco la reja de la casa.",electricidad,ele-015,simulado_variante
+Necesito una toma de 220 para conectar el aire acondicionado.,electricidad,ele-016,simulado
+"nesesito una toma de 220 para conectar el aire acondicionado, necesito un tecnico",electricidad,ele-016,simulado_variante
+Las luces bajan de intensidad cuando arranca la nevera.,electricidad,ele-017,simulado
+Las luces bajan de intensidad cuando arranca la nevera,electricidad,ele-017,simulado_variante
+El tablero eléctrico es muy viejo y tiene fusibles en vez de breakers.,electricidad,ele-018,simulado
+"El tablero eléctrico es muy viejo y tiene fusibles en vez de breakers, gracias",electricidad,ele-018,simulado_variante
+El interruptor de la sala hace ruido y se calienta.,electricidad,ele-019,simulado
+epa el interruptor de la sala hace ruido y se calienta,electricidad,ele-019,simulado_variante
+Quiero poner luces en el jardín con su cableado.,electricidad,ele-020,simulado
+"buen dia, quiero poner luces en el jardín con su cableado",electricidad,ele-020,simulado_variante
+Los enchufes de la cocina dejaron de funcionar todos juntos.,electricidad,ele-021,simulado
+"disculpe, los enchufes de la cosina dejaron de funcionar todos juntos.",electricidad,ele-021,simulado_variante
+Se quemó el bombillo y el sócate quedó dañado.,electricidad,ele-022,simulado
+"buen dia, se quemó el bombillo y el sócate quedó dañado porfa",electricidad,ele-022,simulado_variante
+El cableado de la casa es muy viejo y se recalienta.,electricidad,ele-023,simulado
+el cableado de la casa es muy viejo y se recalienta,electricidad,ele-023,simulado_variante
+El timbre de la puerta no suena.,electricidad,ele-024,simulado
+"buenas tardes, el timbre de la puerta no suena.",electricidad,ele-024,simulado_variante
+"Hay un corto circuito en el cuarto, se bota la luz al prender cualquier cosa.",electricidad,ele-025,simulado
+"epa, ai un corto circuito en el cuarto, se vota la luz al prender cualquier cosa",electricidad,ele-025,simulado_variante
+Necesito instalar una lámpara colgante en el comedor.,electricidad,ele-026,simulado
+necesito instalar una lámpara colgante en el comedor,electricidad,ele-026,simulado_variante
+La luz del baño prende sola y se apaga sola.,electricidad,ele-027,simulado
+la luz del baño prende sola y se apaga sola urgente,electricidad,ele-027,simulado_variante
+El tomacorriente del baño no tiene tapa y los cables están afuera.,electricidad,ele-028,simulado
+"buen dia, el tomacorriente del baño no tiene tapa y los cables están afuera",electricidad,ele-028,simulado_variante
+Se escucha un zumbido en el tablero eléctrico.,electricidad,ele-029,simulado
+buen dia se escucha un zumbido en el tablero eléctrico.,electricidad,ele-029,simulado_variante
+Quiero instalar un regulador de voltaje para toda la casa.,electricidad,ele-030,simulado
+Quiero instalar un regulador de voltaje pa toda la casa urgente,electricidad,ele-030,simulado_variante
+El cable de la acometida está colgando y suelta chispas.,electricidad,ele-031,simulado
+"el cable de la acometida esta colgando y suelta chispas, ayuda",electricidad,ele-031,simulado_variante
+Las luces de la cocina no prenden pero el bombillo está bueno.,electricidad,ele-032,simulado
+"disculpe, las luces de la cosina no prenden pero el bombillo ta bueno.",electricidad,ele-032,simulado_variante
+Quiero agregar más tomacorrientes en la oficina de la casa.,electricidad,ele-033,simulado
+"Quiero agregar más tomacorrientes en la oficina de la casa, gracias",electricidad,ele-033,simulado_variante
+El interruptor de tres vías de la escalera no funciona bien.,electricidad,ele-034,simulado
+"el interruptor de tres vias de la escalera no funciona bien, ayuda",electricidad,ele-034,simulado_variante
+Se fue la luz solo en mi casa y los vecinos sí tienen.,electricidad,ele-035,simulado
+se fue la luz solo en mi casa y los vecinos sí tienen,electricidad,ele-035,simulado_variante
+El enchufe donde conecto la tele está flojo y se sale la clavija.,electricidad,ele-036,simulado
+epa el enchufe donde conecto la tele ta flojo y se sale la clavija.,electricidad,ele-036,simulado_variante
+Necesito instalar un sensor de movimiento para la luz del garaje.,electricidad,ele-037,simulado
+Necesito instalar un sensor de movimiento pa la luz del garaje.,electricidad,ele-037,simulado_variante
+La caja del breaker se calienta mucho.,electricidad,ele-038,simulado
+La caja del breaker se calienta mucho q hago,electricidad,ele-038,simulado_variante
+Hay cables expuestos en la pared del pasillo.,electricidad,ele-039,simulado
+"disculpe, hay cables expuestos en la pared del pasillo.",electricidad,ele-039,simulado_variante
+El dimmer de la sala dejó de regular la luz.,electricidad,ele-040,simulado
+El dimmer de la sala dejo de regular la luz.,electricidad,ele-040,simulado_variante
+Se quemó un cable cuando volvió la luz después del apagón.,electricidad,ele-041,simulado
+"epa, se quemó un cable cuando volvió la luz después del apagón urgente",electricidad,ele-041,simulado_variante
+Quiero cambiar los interruptores viejos por unos modernos.,electricidad,ele-042,simulado
+"buenas tardes, quiero cambiar los interruptores viejos por unos modernos",electricidad,ele-042,simulado_variante
+La lámpara del cuarto hace corto cuando la prendo.,electricidad,ele-043,simulado
+La lampara del cuarto hace corto cuando la prendo.,electricidad,ele-043,simulado_variante
+El tomacorriente echa humo cuando conecto la plancha.,electricidad,ele-044,simulado
+El tomacorriente echa humo cuando conecto la plancha q hago,electricidad,ele-044,simulado_variante
+Necesito instalar una lámpara de emergencia en la entrada.,electricidad,ele-045,simulado
+nesesito instalar una lámpara de emergencia en la entrada urgente,electricidad,ele-045,simulado_variante
+La luz de la fachada no prende de noche.,electricidad,ele-046,simulado
+"disculpe, la luz de la fachada no prende de noche.",electricidad,ele-046,simulado_variante
+"El breaker no sube, se vuelve a botar de inmediato.",electricidad,ele-047,simulado
+El breaker no sube se vuelve a botar de inmediato.,electricidad,ele-047,simulado_variante
+Se oscurece la casa cuando usan la secadora de pelo.,electricidad,ele-048,simulado
+"buenas tardes, se oscurece la casa cuando usan la secadora de pelo.",electricidad,ele-048,simulado_variante
+El enchufe del cuarto da corrientazo al tocarlo.,electricidad,ele-049,simulado
+El enchufe del cuarto da corrientazo al tocarlo q hago,electricidad,ele-049,simulado_variante
+Quiero pasar el cableado de la sala por tubería embutida.,electricidad,ele-050,simulado
+"Quiero pasar el cableado de la sala por tuberia embutida, ayuda",electricidad,ele-050,simulado_variante
+Los bombillos se queman muy seguido en la cocina.,electricidad,ele-051,simulado
+"buenas tardes, los bombillos se queman muy seguido en la cocina",electricidad,ele-051,simulado_variante
+La luz del techo del cuarto no prende con ningún bombillo.,electricidad,ele-052,simulado
+"la luz del techo del cuarto no prende con ningun bombillo, gracias",electricidad,ele-052,simulado_variante
+Necesito instalar el cableado para una cocina eléctrica.,electricidad,ele-053,simulado
+necesito instalar el cableado pa una cocina eléctrica.,electricidad,ele-053,simulado_variante
+El interruptor se quedó pegado en encendido.,electricidad,ele-054,simulado
+"epa, el interruptor se quedó pegado en encendido.",electricidad,ele-054,simulado_variante
+Se derritió la regleta y el tomacorriente quedó negro.,electricidad,ele-055,simulado
+"se derritio la regleta y el tomacorriente quedo negro, ayuda",electricidad,ele-055,simulado_variante
+Quiero instalar un tablero eléctrico nuevo con más circuitos.,electricidad,ele-056,simulado
+Quiero instalar un tablero electrico nuevo con mas circuitos.,electricidad,ele-056,simulado_variante
+Las luces del patio se apagan cuando llueve.,electricidad,ele-057,simulado
+las luces del patio se apagan cuando llueve urgente,electricidad,ele-057,simulado_variante
+Hay un olor a quemado que sale de un tomacorriente del pasillo.,electricidad,ele-058,simulado
+"hay un olor a quemado que sale de un tomacorriente del pasillo, ayuda",electricidad,ele-058,simulado_variante
+El voltaje en la casa está muy bajo y nada funciona bien.,electricidad,ele-059,simulado
+"epa, el voltaje en la casa ta muy bajo y na funciona bien",electricidad,ele-059,simulado_variante
+La toma de corriente de la nevera chispea.,electricidad,ele-060,simulado
+La toma de corriente de la nevera chispea,electricidad,ele-060,simulado_variante
+Se botó la luz y ningún breaker está abajo.,electricidad,ele-061,simulado
+"Se botó la luz y ningún breker está abajo, nesesito un tecnico",electricidad,ele-061,simulado_variante
+Necesito colocar un bombillo en el techo alto de la sala.,electricidad,ele-062,simulado
+"necesito colocar un bombillo en el techo alto de la sala, gracias",electricidad,ele-062,simulado_variante
+La luz del baño tarda mucho en prender.,electricidad,ele-063,simulado
+"la luz del baño tarda mucho en prender, ayuda",electricidad,ele-063,simulado_variante
+El cable que va al calentador se ve quemado.,electricidad,ele-064,simulado
+"disculpe, el cable que va al calentador se ve quemado.",electricidad,ele-064,simulado_variante
+Quiero instalar una cerca eléctrica con su conexión.,electricidad,ele-065,simulado
+"epa, quiero instalar una cerca eléctrica con su conexión, necesito un tecnico",electricidad,ele-065,simulado_variante
+Las tomas del cuarto no tienen tierra y me da corriente la computadora.,electricidad,ele-066,simulado
+Las tomas del cuarto no tienen tierra y me da corriente la computadora nesesito un tecnico,electricidad,ele-066,simulado_variante
+El tubo fluorescente de la cocina parpadea y no prende completo.,electricidad,ele-067,simulado
+el tubo fluorescente de la cocina parpadea y no prende completo urgente,electricidad,ele-067,simulado_variante
+Se bota el breaker cuando conecto el microondas y la cafetera juntos.,electricidad,ele-068,simulado
+"hola, se bota el breaker cuando conecto el microondas y la cafetera juntos",electricidad,ele-068,simulado_variante
+El interruptor de la luz echó chispa y se quemó.,electricidad,ele-069,simulado
+El interruptor de la luz echó chispa y se quemó porfa,electricidad,ele-069,simulado_variante
+Necesito revisar la instalación eléctrica antes de mudarme.,electricidad,ele-070,simulado
+"epa, necesito revisar la instalación eléctrica antes de mudarme.",electricidad,ele-070,simulado_variante
+La luz de la escalera no funciona desde hace días.,electricidad,ele-071,simulado
+la luz de la escalera no funciona desde hace dias,electricidad,ele-071,simulado_variante
+El cable del poste a la casa se ve dañado.,electricidad,ele-072,simulado
+"buen dia, el cable del poste a la casa se ve dañado porfa",electricidad,ele-072,simulado_variante
+Quiero instalar luces en el techo con plafones.,electricidad,ele-073,simulado
+"Quiero instalar luces en el techo con plafones, gracias",electricidad,ele-073,simulado_variante
+La corriente sube y baja y se escuchan los bombillos.,electricidad,ele-074,simulado
+"hola la corriente sube y baja y se escuchan los bombillos, gracias",electricidad,ele-074,simulado_variante
+El tomacorriente de la lavadora no da corriente.,electricidad,ele-075,simulado
+El tomacorriente de la labadora no da corriente urgente,electricidad,ele-075,simulado_variante
+Se quemaron varios aparatos por una subida de voltaje.,electricidad,ele-076,simulado
+Se quemaron varios aparatos por una subida de voltaje,electricidad,ele-076,simulado_variante
+Hay que cambiar el breaker de la ducha eléctrica que se recalienta.,electricidad,ele-077,simulado
+"buen dia, hay que cambiar el breaker de la ducha eléctrica que se recalienta, necesito un tecnico",electricidad,ele-077,simulado_variante
+Las luces de toda la casa titilan en la noche.,electricidad,ele-078,simulado
+Las luces de toda la casa titilan en la noche q hago,electricidad,ele-078,simulado_variante
+Quiero instalar un tomacorriente con USB en la mesa de noche.,electricidad,ele-079,simulado
+quiero instalar un tomacorriente con usb en la mesa de noche porfa,electricidad,ele-079,simulado_variante
+Se oye chisporroteo dentro de la pared.,electricidad,ele-080,simulado
+Se oye chisporroteo dentro de la pared porfa,electricidad,ele-080,simulado_variante
+El interruptor del cuarto no apaga la luz.,electricidad,ele-081,simulado
+"disculpe, el interruptor del cuarto no apaga la luz.",electricidad,ele-081,simulado_variante
+Necesito conectar la planta eléctrica al tablero de la casa.,electricidad,ele-082,simulado
+nesesito conectar la planta eléctrica al tablero de la casa,electricidad,ele-082,simulado_variante
+El sócate de la lámpara está flojo y el bombillo se apaga.,electricidad,ele-083,simulado
+"El sócate de la lámpara está flojo y el bombillo se apaga, gracias",electricidad,ele-083,simulado_variante
+Se partió la tapa del tomacorriente y quedan los cables a la vista.,electricidad,ele-084,simulado
+Se partio la tapa del tomacorriente y quedan los cables a la vista necesito un tecnico,electricidad,ele-084,simulado_variante
+La luz del garaje se quedó prendida y el interruptor no la apaga.,electricidad,ele-085,simulado
+"epa, la luz del garaje se quedó prendida y el interruptor no la apaga",electricidad,ele-085,simulado_variante
+Quiero reubicar un tomacorriente que quedó detrás del mueble.,electricidad,ele-086,simulado
+quiero reubicar un tomacorriente q quedó detrás del mueble.,electricidad,ele-086,simulado_variante
+El cableado del techo hace ruido cuando se prende la luz.,electricidad,ele-087,simulado
+"buen dia, el cableado del techo ase ruido cuando se prende la luz.",electricidad,ele-087,simulado_variante
+Se botan los breakers cuando prendemos los dos aires.,electricidad,ele-088,simulado
+buenas tardes se botan los breakers cuando prendemos los dos aires.,electricidad,ele-088,simulado_variante
+La extensión eléctrica se quemó y dañó el enchufe.,electricidad,ele-089,simulado
+"disculpe, la extensión eléctrica se quemó y dañó el enchufe.",electricidad,ele-089,simulado_variante
+El reflector del patio no enciende.,electricidad,ele-090,simulado
+"buenas, el reflector del patio no enciende.",electricidad,ele-090,simulado_variante
+Necesito instalar luces LED debajo de los gabinetes de la cocina.,electricidad,ele-091,simulado
+"Necesito instalar luces LED debajo de los gabinetes de la cocina, necesito un tecnico",electricidad,ele-091,simulado_variante
+El medidor de luz hace ruido y se calienta.,electricidad,ele-092,simulado
+el medidor de luz ase ruido y se calienta.,electricidad,ele-092,simulado_variante
+Las luces de la casa se apagan solas por segundos.,electricidad,ele-093,simulado
+"buenas, las luces de la casa se apagan solas por segundos",electricidad,ele-093,simulado_variante
+Quiero cambiar el cable de la cocina porque es muy delgado.,electricidad,ele-094,simulado
+"hola, quiero cambiar el cable de la cocina xq es muy delgado.",electricidad,ele-094,simulado_variante
+El tomacorriente del baño saltó y ya no sirve.,electricidad,ele-095,simulado
+buenas el tomacorriente del baño saltó y ya no sirve urgente,electricidad,ele-095,simulado_variante
+La luz del comedor solo prende si muevo el interruptor varias veces.,electricidad,ele-096,simulado
+La luz del comedor solo prende si muevo el interruptor varias veces ayuda,electricidad,ele-096,simulado_variante
+Necesito instalar un protector de voltaje en el tablero.,electricidad,ele-097,simulado
+"epa, necesito instalar un protector de voltaje en el tablero.",electricidad,ele-097,simulado_variante
+El cable de la pared está caliente al tacto.,electricidad,ele-098,simulado
+"disculpe, el cable de la pared esta caliente al tacto, gracias",electricidad,ele-098,simulado_variante
+Se apagaron todas las luces del piso de arriba.,electricidad,ele-099,simulado
+Se apagaron todas las luces del piso de arriba,electricidad,ele-099,simulado_variante
+El enchufe de la cocina suelta un olor a plástico quemado.,electricidad,ele-100,simulado
+El enchufe de la cosina suelta un olor a plástico quemado porfa,electricidad,ele-100,simulado_variante
+Cuando conecto el televisor se bota el breaker de la sala.,electricidad,ele-101,simulado
+Cuando conecto el televisor se vota el breker de la sala q hago,electricidad,ele-101,simulado_variante
+Se va la luz del cuarto cuando enciendo el equipo de sonido.,electricidad,ele-102,simulado
+Se va la luz del cuarto cuando enciendo el equipo de sonido,electricidad,ele-102,simulado_variante
+El enchufe de la cafetera se calienta y huele a quemado.,electricidad,ele-103,simulado
+"disculpe, el enchufe de la cafetera se calienta y uele a quemado",electricidad,ele-103,simulado_variante
+Cada vez que prendo la plancha se apagan las luces de la cocina.,electricidad,ele-104,simulado
+buenas cada vez que prendo la plancha se apagan las luces de la cosina.,electricidad,ele-104,simulado_variante
+Mi nevera dejó de enfriar.,electrodomesticos,edo-001,simulado
+"buen dia, mi nebera dejó de enfriar.",electrodomesticos,edo-001,simulado_variante
+"Mi lavadora enciende, pero no centrifuga.",electrodomesticos,edo-002,simulado
+"mi lavadora enciende, pero no centrifuga q hago",electrodomesticos,edo-002,simulado_variante
+La cocina no prende las hornillas aunque sale el gas.,electrodomesticos,edo-003,simulado
+"buenas, la cosina no prende las ornillas aunque sale el gas.",electrodomesticos,edo-003,simulado_variante
+El microondas hace ruido pero no calienta la comida.,electrodomesticos,edo-004,simulado
+"buenas, el microondas hace ruido pero no calienta la comida",electrodomesticos,edo-004,simulado_variante
+La secadora da vueltas pero la ropa sale mojada.,electrodomesticos,edo-005,simulado
+La secadora da vueltas pero la ropa sale mojada gracias,electrodomesticos,edo-005,simulado_variante
+El congelador está haciendo demasiado hielo en las paredes.,electrodomesticos,edo-006,simulado
+El congelador esta haciendo demasiado hielo en las paredes,electrodomesticos,edo-006,simulado_variante
+La lavadora no bota el agua al terminar el ciclo.,electrodomesticos,edo-007,simulado
+"hola, la labadora no vota el agua al terminar el ciclo",electrodomesticos,edo-007,simulado_variante
+El horno de la cocina no calienta parejo.,electrodomesticos,edo-008,simulado
+"el horno de la cocina no calienta parejo, necesito un tecnico",electrodomesticos,edo-008,simulado_variante
+La nevera hace un ruido muy fuerte por la parte de atrás.,electrodomesticos,edo-009,simulado
+"hola, la nevera hace un ruido muy fuerte por la parte de atras.",electrodomesticos,edo-009,simulado_variante
+El aire acondicionado prende pero no enfría.,electrodomesticos,edo-010,simulado
+el aire acondicionado prende pero no enfría porfa,electrodomesticos,edo-010,simulado_variante
+La lavadora se mueve mucho y brinca cuando centrifuga.,electrodomesticos,edo-011,simulado
+"hola, la lavadora se mueve mucho y brinca cuando centrifuga",electrodomesticos,edo-011,simulado_variante
+El filtro de agua de la nevera está goteando por dentro.,electrodomesticos,edo-012,simulado
+El filtro de agua de la nebera está goteando por dentro urgente,electrodomesticos,edo-012,simulado_variante
+La licuadora huele a quemado y se detiene.,electrodomesticos,edo-013,simulado
+"La licuadora huele a quemado y se detiene, necesito un tecnico",electrodomesticos,edo-013,simulado_variante
+La nevera bota agua por debajo de las gavetas.,electrodomesticos,edo-014,simulado
+"hola la nevera bota agua por debajo de las gavetas, necesito un tecnico",electrodomesticos,edo-014,simulado_variante
+El lavavajillas no se llena de agua.,electrodomesticos,edo-015,simulado
+"buenas tardes, el lavavajillas no se llena de agua, necesito un tecnico",electrodomesticos,edo-015,simulado_variante
+La cocina eléctrica tiene una hornilla que no calienta.,electrodomesticos,edo-016,simulado
+disculpe la cocina eléctrica tiene una hornilla que no calienta,electrodomesticos,edo-016,simulado_variante
+La lavadora muestra un código de error y no arranca.,electrodomesticos,edo-017,simulado
+La labadora muestra un código de error y no arranca,electrodomesticos,edo-017,simulado_variante
+El freezer se descongela solo.,electrodomesticos,edo-018,simulado
+buenas el freezer se descongela solo.,electrodomesticos,edo-018,simulado_variante
+La puerta de la lavadora no abre al terminar.,electrodomesticos,edo-019,simulado
+La puerta de la labadora no abre al terminar q hago,electrodomesticos,edo-019,simulado_variante
+El microondas da corriente cuando lo toco.,electrodomesticos,edo-020,simulado
+"el microondas da corriente cuando lo toco, necesito un tecnico",electrodomesticos,edo-020,simulado_variante
+La nevera no prende la luz de adentro y tampoco enfría.,electrodomesticos,edo-021,simulado
+"la nevera no prende la luz de adentro y tampoco enfría, gracias",electrodomesticos,edo-021,simulado_variante
+El calentador de agua no calienta.,electrodomesticos,edo-022,simulado
+"hola, el calentador de agua no calienta, gracias",electrodomesticos,edo-022,simulado_variante
+La secadora se apaga a mitad del ciclo.,electrodomesticos,edo-023,simulado
+"La secadora se apaga a mitad del ciclo, gracias",electrodomesticos,edo-023,simulado_variante
+El horno no prende con el encendido automático.,electrodomesticos,edo-024,simulado
+el orno no prende con el encendido automático,electrodomesticos,edo-024,simulado_variante
+La lavadora no exprime la ropa.,electrodomesticos,edo-025,simulado
+"la lavadora no exprime la ropa, gracias",electrodomesticos,edo-025,simulado_variante
+El compresor de la nevera arranca y se apaga enseguida.,electrodomesticos,edo-026,simulado
+El compresor de la nevera arranca y se apaga enseguida,electrodomesticos,edo-026,simulado_variante
+El aire acondicionado bota agua dentro del cuarto.,electrodomesticos,edo-027,simulado
+El aire acondicionado vota agua dentro del cuarto.,electrodomesticos,edo-027,simulado_variante
+La cocina de gas tiene la llama amarilla y bota hollín.,electrodomesticos,edo-028,simulado
+La cosina de gas tiene la llama amarilla y vota hollín urgente,electrodomesticos,edo-028,simulado_variante
+El motor de la lavadora suena pero el tambor no gira.,electrodomesticos,edo-029,simulado
+el motor de la labadora suena pero el tambor no gira.,electrodomesticos,edo-029,simulado_variante
+La nevera enfría arriba pero abajo está caliente.,electrodomesticos,edo-030,simulado
+La nebera enfría arriba pero abajo está caliente,electrodomesticos,edo-030,simulado_variante
+La campana extractora de la cocina no succiona.,electrodomesticos,edo-031,simulado
+"La campana extractora de la cosina no succiona, necesito un tecnico",electrodomesticos,edo-031,simulado_variante
+El microondas se apaga solo después de unos segundos.,electrodomesticos,edo-032,simulado
+El microondas se apaga solo después de unos segundos porfa,electrodomesticos,edo-032,simulado_variante
+El empaque de la puerta de la nevera está roto y no sella.,electrodomesticos,edo-033,simulado
+El empaque de la puerta de la nebera ta roto y no sella.,electrodomesticos,edo-033,simulado_variante
+La lavadora huele mal y deja la ropa con olor.,electrodomesticos,edo-034,simulado
+"la labadora uele mal y deja la ropa con olor, ayuda",electrodomesticos,edo-034,simulado_variante
+El dispensador de hielo de la nevera no funciona.,electrodomesticos,edo-035,simulado
+"buenas, el dispensador de hielo de la nevera no funciona",electrodomesticos,edo-035,simulado_variante
+La secadora hace un ruido de metal raspando.,electrodomesticos,edo-036,simulado
+la secadora ase un ruido de metal raspando.,electrodomesticos,edo-036,simulado_variante
+Al horno se le dañó la perilla del termostato.,electrodomesticos,edo-037,simulado
+buen dia al orno se le dañó la perilla del termostato,electrodomesticos,edo-037,simulado_variante
+El aire acondicionado hace mucho ruido y vibra.,electrodomesticos,edo-038,simulado
+"epa, el aire acondicionado hace mucho ruido y vibra",electrodomesticos,edo-038,simulado_variante
+La lavadora se llena de agua pero no lava.,electrodomesticos,edo-039,simulado
+la labadora se llena de agua pero no lava,electrodomesticos,edo-039,simulado_variante
+La nevera tiene escarcha en el congelador y no enfría abajo.,electrodomesticos,edo-040,simulado
+La nevera tiene escarcha en el congelador y no enfria abajo,electrodomesticos,edo-040,simulado_variante
+El calentador eléctrico se bota y el agua sale fría.,electrodomesticos,edo-041,simulado
+"El calentador eléctrico se bota y el agua sale fría, gracias",electrodomesticos,edo-041,simulado_variante
+El tostador no baja la palanca.,electrodomesticos,edo-042,simulado
+"hola, el tostador no baja la palanca",electrodomesticos,edo-042,simulado_variante
+La cocina tiene olor a gas cuando está apagada.,electrodomesticos,edo-043,simulado
+"buenas, la cosina tiene olor a gas cuando ta apagada urgente",electrodomesticos,edo-043,simulado_variante
+El lavavajillas deja los platos sucios.,electrodomesticos,edo-044,simulado
+"disculpe, el lavavajillas deja los platos sucios.",electrodomesticos,edo-044,simulado_variante
+La lavadora no termina el ciclo y se queda pegada.,electrodomesticos,edo-045,simulado
+"hola, la labadora no termina el ciclo y se queda pegada.",electrodomesticos,edo-045,simulado_variante
+El aire acondicionado no prende con el control.,electrodomesticos,edo-046,simulado
+el aire acondicionado no prende con el control,electrodomesticos,edo-046,simulado_variante
+La nevera da corriente al abrir la puerta.,electrodomesticos,edo-047,simulado
+"La nevera da corriente al abrir la puerta, ayuda",electrodomesticos,edo-047,simulado_variante
+El microondas echa chispas por dentro.,electrodomesticos,edo-048,simulado
+el microondas echa chispas por dentro,electrodomesticos,edo-048,simulado_variante
+La secadora no calienta.,electrodomesticos,edo-049,simulado
+"buenas, la secadora no calienta urgente",electrodomesticos,edo-049,simulado_variante
+El motor del freezer no arranca.,electrodomesticos,edo-050,simulado
+El motor del freezer no arranca,electrodomesticos,edo-050,simulado_variante
+La lavadora bota agua por debajo cuando lava.,electrodomesticos,edo-051,simulado
+disculpe la lavadora bota agua por debajo cuando lava porfa,electrodomesticos,edo-051,simulado_variante
+Las hornillas de la cocina prenden con llama muy bajita.,electrodomesticos,edo-052,simulado
+"epa, las hornillas de la cocina prenden con llama muy bajita porfa",electrodomesticos,edo-052,simulado_variante
+La nevera se apaga sola cada cierto tiempo.,electrodomesticos,edo-053,simulado
+la nebera se apaga sola cada cierto tiempo.,electrodomesticos,edo-053,simulado_variante
+El aire acondicionado huele a humedad.,electrodomesticos,edo-054,simulado
+el aire acondicionado uele a humedad,electrodomesticos,edo-054,simulado_variante
+La lavadora se apaga sola en medio del lavado.,electrodomesticos,edo-055,simulado
+La lavadora se apaga sola en medio del lavado,electrodomesticos,edo-055,simulado_variante
+El horno microondas no gira el plato.,electrodomesticos,edo-056,simulado
+buenas tardes el horno microondas no gira el plato necesito un tecnico,electrodomesticos,edo-056,simulado_variante
+La nevera nueva no está enfriando como debería.,electrodomesticos,edo-057,simulado
+la nebera nueva no ta enfriando como debería.,electrodomesticos,edo-057,simulado_variante
+El calentador de agua hace ruido de hervor.,electrodomesticos,edo-058,simulado
+epa el calentador de agua hace ruido de hervor,electrodomesticos,edo-058,simulado_variante
+La secadora no arranca aunque está conectada.,electrodomesticos,edo-059,simulado
+la secadora no arranca aunque ta conectada.,electrodomesticos,edo-059,simulado_variante
+La lavadora no agarra agua caliente.,electrodomesticos,edo-060,simulado
+La lavadora no agarra agua caliente,electrodomesticos,edo-060,simulado_variante
+El ventilador de la nevera no gira.,electrodomesticos,edo-061,simulado
+"buenas, el ventilador de la nevera no gira",electrodomesticos,edo-061,simulado_variante
+El aire acondicionado congela el serpentín y luego bota agua.,electrodomesticos,edo-062,simulado
+el aire acondicionado congela el serpentin y luego bota agua.,electrodomesticos,edo-062,simulado_variante
+La cocina tiene el chispero dañado y hay que prenderla con fósforo.,electrodomesticos,edo-063,simulado
+La cosina tiene el chispero dañado y ai q prenderla con fosforo.,electrodomesticos,edo-063,simulado_variante
+El lavavajillas no bota el agua.,electrodomesticos,edo-064,simulado
+"buenas tardes, el lavavajillas no bota el agua.",electrodomesticos,edo-064,simulado_variante
+La nevera hace un clic y no arranca el motor.,electrodomesticos,edo-065,simulado
+la nebera ase un clic y no arranca el motor.,electrodomesticos,edo-065,simulado_variante
+La lavadora rompe la ropa al lavar.,electrodomesticos,edo-066,simulado
+La labadora rompe la ropa al lavar urgente,electrodomesticos,edo-066,simulado_variante
+El microondas no enciende el panel.,electrodomesticos,edo-067,simulado
+el microondas no enciende el panel,electrodomesticos,edo-067,simulado_variante
+El aire acondicionado se apaga a los pocos minutos.,electrodomesticos,edo-068,simulado
+el aire acondicionado se apaga a los pocos minutos urgente,electrodomesticos,edo-068,simulado_variante
+La nevera se llenó de hielo por detrás y gotea.,electrodomesticos,edo-069,simulado
+"la nevera se llenó de hielo por detrás y gotea, gracias",electrodomesticos,edo-069,simulado_variante
+La secadora tarda horas en secar.,electrodomesticos,edo-070,simulado
+la secadora tarda horas en secar,electrodomesticos,edo-070,simulado_variante
+El horno no mantiene la temperatura.,electrodomesticos,edo-071,simulado
+el orno no mantiene la temperatura urgente,electrodomesticos,edo-071,simulado_variante
+La lavadora hace un ruido muy fuerte al centrifugar.,electrodomesticos,edo-072,simulado
+la labadora ase un ruido muy fuerte al centrifugar.,electrodomesticos,edo-072,simulado_variante
+El extractor de jugo no prende.,electrodomesticos,edo-073,simulado
+"hola, el extractor de jugo no prende",electrodomesticos,edo-073,simulado_variante
+La nevera tiene un olor a gas raro.,electrodomesticos,edo-074,simulado
+La nevera tiene un olor a gas raro q hago,electrodomesticos,edo-074,simulado_variante
+El aire acondicionado de ventana gotea hacia adentro.,electrodomesticos,edo-075,simulado
+el aire acondicionado de ventana gotea hacia adentro,electrodomesticos,edo-075,simulado_variante
+La cocina no prende el horno pero las hornillas sí.,electrodomesticos,edo-076,simulado
+"buenas tardes, la cocina no prende el orno pero las ornillas sí urgente",electrodomesticos,edo-076,simulado_variante
+La lavadora no tiene fuerza para girar con carga.,electrodomesticos,edo-077,simulado
+"buenas tardes, la lavadora no tiene fuerza para girar con carga",electrodomesticos,edo-077,simulado_variante
+"El congelador no congela, solo enfría un poco.",electrodomesticos,edo-078,simulado
+El congelador no congela solo enfría un poco porfa,electrodomesticos,edo-078,simulado_variante
+La secadora se pone muy caliente por fuera.,electrodomesticos,edo-079,simulado
+La secadora se pone muy caliente por fuera porfa,electrodomesticos,edo-079,simulado_variante
+El microondas suena pero se queda la luz apagada.,electrodomesticos,edo-080,simulado
+"hola, el microondas suena pero se queda la luz apagada",electrodomesticos,edo-080,simulado_variante
+La lavadora no desagua y queda llena de agua jabonosa.,electrodomesticos,edo-081,simulado
+"La lavadora no desagua y queda llena de agua jabonosa, ayuda",electrodomesticos,edo-081,simulado_variante
+La nevera bota agua por el frente de la puerta.,electrodomesticos,edo-082,simulado
+"buen dia, la nevera bota agua por el frente de la puerta.",electrodomesticos,edo-082,simulado_variante
+El aire acondicionado sopla aire caliente.,electrodomesticos,edo-083,simulado
+"disculpe, el aire acondicionado sopla aire caliente",electrodomesticos,edo-083,simulado_variante
+La cocina tiene una perilla rota y no regula la llama.,electrodomesticos,edo-084,simulado
+"buenas, la cosina tiene una perilla rota y no regula la llama, nesesito un tecnico",electrodomesticos,edo-084,simulado_variante
+El calentador de agua tarda muchísimo en calentar.,electrodomesticos,edo-085,simulado
+"buen dia, el calentador de agua tarda muchísimo en calentar, gracias",electrodomesticos,edo-085,simulado_variante
+La lavadora tiene el tambor flojo y suena.,electrodomesticos,edo-086,simulado
+"buenas tardes, la lavadora tiene el tambor flojo y suena porfa",electrodomesticos,edo-086,simulado_variante
+La nevera sigue funcionando pero no enfría nada.,electrodomesticos,edo-087,simulado
+La nebera sigue funcionando pero no enfría nada.,electrodomesticos,edo-087,simulado_variante
+El lavavajillas tiene una fuga por la puerta.,electrodomesticos,edo-088,simulado
+disculpe el lavavajillas tiene una fuga por la puerta.,electrodomesticos,edo-088,simulado_variante
+La secadora tiene el filtro roto.,electrodomesticos,edo-089,simulado
+"buen dia, la secadora tiene el filtro roto",electrodomesticos,edo-089,simulado_variante
+El aire acondicionado prende y apaga constantemente.,electrodomesticos,edo-090,simulado
+"buenas, el aire acondicionado prende y apaga constantemente",electrodomesticos,edo-090,simulado_variante
+La cocina eléctrica no prende ninguna hornilla.,electrodomesticos,edo-091,simulado
+La cosina electrica no prende ninguna hornilla ayuda,electrodomesticos,edo-091,simulado_variante
+La lavadora no carga el suavizante.,electrodomesticos,edo-092,simulado
+la labadora no carga el suavizante,electrodomesticos,edo-092,simulado_variante
+El freezer horizontal hace mucho ruido.,electrodomesticos,edo-093,simulado
+El freezer horizontal hace mucho ruido urgente,electrodomesticos,edo-093,simulado_variante
+El microondas calienta pero hace un zumbido fuerte.,electrodomesticos,edo-094,simulado
+"epa, el microondas calienta pero hace un zumbido fuerte.",electrodomesticos,edo-094,simulado_variante
+La nevera no tiene fuerza y se calienta la comida.,electrodomesticos,edo-095,simulado
+"La nebera no tiene fuerza y se calienta la comida, ayuda",electrodomesticos,edo-095,simulado_variante
+La lavadora de carga frontal no cierra la puerta.,electrodomesticos,edo-096,simulado
+La lavadora de carga frontal no cierra la puerta,electrodomesticos,edo-096,simulado_variante
+El aire acondicionado no responde y tiene una luz parpadeando.,electrodomesticos,edo-097,simulado
+el aire acondicionado no responde y tiene una luz parpadeando porfa,electrodomesticos,edo-097,simulado_variante
+La nevera hace hielo en el agua de las botellas del refrigerador.,electrodomesticos,edo-098,simulado
+"buenas, la nevera hace hielo en el agua de las botellas del refrigerador.",electrodomesticos,edo-098,simulado_variante
+La cocina a gas tiene un quemador que se apaga solo.,electrodomesticos,edo-099,simulado
+la cocina a gas tiene un quemador q se apaga solo porfa,electrodomesticos,edo-099,simulado_variante
+La lavadora no cambia de ciclo y se queda remojando.,electrodomesticos,edo-100,simulado
+"buen dia, la lavadora no cambia de ciclo y se queda remojando urgente",electrodomesticos,edo-100,simulado_variante
+La tele no da imagen aunque se escucha el sonido.,electrodomesticos,edo-101,simulado
+La tele no da imagen aunque se escucha el sonido porfa,electrodomesticos,edo-101,simulado_variante
+El televisor se apaga solo a los pocos minutos de encenderlo.,electrodomesticos,edo-102,simulado
+El televisor se apaga solo a los pocos minutos de encenderlo,electrodomesticos,edo-102,simulado_variante
+El televisor tiene rayas en la pantalla y parpadea.,electrodomesticos,edo-103,simulado
+El televisor tiene rayas en la pantalla y parpadea porfa,electrodomesticos,edo-103,simulado_variante
+El televisor no responde al control ni a los botones.,electrodomesticos,edo-104,simulado
+"disculpe, el televisor no responde al control ni a los botones.",electrodomesticos,edo-104,simulado_variante
+El equipo de sonido no prende y no se ve la luz de encendido.,electrodomesticos,edo-105,simulado
+El equipo de sonido no prende y no se ve la luz de encendido,electrodomesticos,edo-105,simulado_variante
+La corneta del equipo de sonido suena distorsionada.,electrodomesticos,edo-106,simulado
+La corneta del equipo de sonido suena distorsionada,electrodomesticos,edo-106,simulado_variante
+La cafetera no calienta el agua.,electrodomesticos,edo-107,simulado
+la cafetera no calienta el agua,electrodomesticos,edo-107,simulado_variante
+La cafetera eléctrica gotea por debajo cuando la uso.,electrodomesticos,edo-108,simulado
+La cafetera eléctrica gotea por debajo cuando la uso urgente,electrodomesticos,edo-108,simulado_variante
+La plancha de ropa no calienta aunque se prende la luz.,electrodomesticos,edo-109,simulado
+La plancha de ropa no calienta aunque se prende la luz urgente,electrodomesticos,edo-109,simulado_variante
+La plancha bota agua por la base cuando uso el vapor.,electrodomesticos,edo-110,simulado
+"La plancha vota agua por la base cuando uso el vapor, gracias",electrodomesticos,edo-110,simulado_variante
+La aspiradora prende pero no succiona el polvo.,electrodomesticos,edo-111,simulado
+La aspiradora prende pero no succiona el polvo,electrodomesticos,edo-111,simulado_variante
+La freidora de aire no calienta y marca un error.,electrodomesticos,edo-112,simulado
+La freidora de aire no calienta y marca un error,electrodomesticos,edo-112,simulado_variante
+La tostadora no se queda abajo y no tuesta el pan.,electrodomesticos,edo-113,simulado
+"disculpe, la tostadora no se queda abajo y no tuesta el pan.",electrodomesticos,edo-113,simulado_variante
+El horno eléctrico de mesa no llega a la temperatura.,electrodomesticos,edo-114,simulado
+el orno eléctrico de mesa no llega a la temperatura,electrodomesticos,edo-114,simulado_variante
+El ventilador de pie no gira las aspas aunque suena el motor.,electrodomesticos,edo-115,simulado
+"hola, el ventilador de pie no gira las aspas aunque suena el motor.",electrodomesticos,edo-115,simulado_variante
+La batidora se detiene cuando la uso con masa.,electrodomesticos,edo-116,simulado
+La batidora se detiene cuando la uso con masa porfa,electrodomesticos,edo-116,simulado_variante
+La licuadora bota líquido por la base del vaso.,electrodomesticos,edo-117,simulado
+la licuadora bota líquido por la base del vaso urgente,electrodomesticos,edo-117,simulado_variante
+El termo eléctrico no mantiene el agua caliente.,electrodomesticos,edo-118,simulado
+El termo electrico no mantiene el agua caliente.,electrodomesticos,edo-118,simulado_variante
+La olla arrocera no cocina el arroz completo.,electrodomesticos,edo-119,simulado
+"epa, la olla arrocera no cocina el arroz completo",electrodomesticos,edo-119,simulado_variante
+La máquina de coser eléctrica no arranca el motor.,electrodomesticos,edo-120,simulado
+"buenas tardes la máquina de coser eléctrica no arranca el motor, gracias",electrodomesticos,edo-120,simulado_variante
+El dispensador de agua no enfría el botellón.,electrodomesticos,edo-121,simulado
+"buenas tardes, el dispensador de agua no enfria el botellon, necesito un tecnico",electrodomesticos,edo-121,simulado_variante
+La campana de la cocina tiene el motor trancado.,electrodomesticos,edo-122,simulado
+"disculpe, la campana de la cosina tiene el motor trancado",electrodomesticos,edo-122,simulado_variante
+El televisor prende la luz roja pero la pantalla sigue en negro.,electrodomesticos,edo-123,simulado
+"disculpe, el televisor prende la luz roja pero la pantalla sigue en negro.",electrodomesticos,edo-123,simulado_variante
+La pantalla de la tele se puso negra y no vuelve a dar imagen.,electrodomesticos,edo-124,simulado
+"la pantalla de la tele se puso negra y no vuelve a dar imagen, gracias",electrodomesticos,edo-124,simulado_variante
+El monitor de la computadora se queda en negro al encenderlo.,electrodomesticos,edo-125,simulado
+"el monitor de la computadora se queda en negro al encenderlo, gracias",electrodomesticos,edo-125,simulado_variante
+La cerradura de la puerta se trabó.,reparaciones_menores,rep-001,simulado
+la cerradura de la puerta se trabo,reparaciones_menores,rep-001,simulado_variante
+Se me quedaron las llaves adentro y no puedo entrar a la casa.,reparaciones_menores,rep-002,simulado
+"Se me quedaron las llaves adentro y no puedo entrar a la casa, necesito un tecnico",reparaciones_menores,rep-002,simulado_variante
+La puerta del cuarto roza con el piso y no cierra.,reparaciones_menores,rep-003,simulado
+"epa, la puerta del cuarto roza con el piso y no cierra.",reparaciones_menores,rep-003,simulado_variante
+Hay que pintar la sala porque la pintura está pelada.,reparaciones_menores,rep-004,simulado
+epa hay que pintar la sala porque la pintura está pelada.,reparaciones_menores,rep-004,simulado_variante
+La bisagra del closet se partió y la puerta está guindando.,reparaciones_menores,rep-005,simulado
+"hola, la bisagra del closet se partio y la puerta ta guindando.",reparaciones_menores,rep-005,simulado_variante
+Necesito cambiar la cerradura de la puerta principal.,reparaciones_menores,rep-006,simulado
+nesesito cambiar la serradura de la puerta principal.,reparaciones_menores,rep-006,simulado_variante
+La manilla de la puerta del baño se cayó.,reparaciones_menores,rep-007,simulado
+La manilla de la puerta del baño se cayó,reparaciones_menores,rep-007,simulado_variante
+Se despegó el friso de la pared de la cocina.,reparaciones_menores,rep-008,simulado
+se despegó el friso de la pared de la cocina porfa,reparaciones_menores,rep-008,simulado_variante
+Las gavetas del gabinete no cierran bien.,reparaciones_menores,rep-009,simulado
+Las gavetas del gabinete no cierran bien urgente,reparaciones_menores,rep-009,simulado_variante
+Quiero colgar unos cuadros y unas repisas en la pared.,reparaciones_menores,rep-010,simulado
+quiero colgar unos cuadros y unas repisas en la pare,reparaciones_menores,rep-010,simulado_variante
+La ventana no cierra porque el riel está dañado.,reparaciones_menores,rep-011,simulado
+la ventana no cierra porque el riel esta dañado.,reparaciones_menores,rep-011,simulado_variante
+El portón del garaje está pesado y cuesta abrirlo.,reparaciones_menores,rep-012,simulado
+"el portón del garaje ta pesado y cuesta abrirlo, gracias",reparaciones_menores,rep-012,simulado_variante
+Hay grietas en la pared del cuarto y quiero resanarlas.,reparaciones_menores,rep-013,simulado
+"disculpe, hay grietas en la pared del cuarto y quiero resanarlas porfa",reparaciones_menores,rep-013,simulado_variante
+Se rompió una cerámica del piso de la sala.,reparaciones_menores,rep-014,simulado
+hola se rompió una cerámica del piso de la sala gracias,reparaciones_menores,rep-014,simulado_variante
+La puerta de madera se hinchó con la humedad y no cierra.,reparaciones_menores,rep-015,simulado
+la puerta de madera se hincho con la humedad y no cierra q hago,reparaciones_menores,rep-015,simulado_variante
+Necesito armar un closet que compré por partes.,reparaciones_menores,rep-016,simulado
+buen dia nesesito armar un closet que compré por partes.,reparaciones_menores,rep-016,simulado_variante
+El candado de la reja está oxidado y no abre.,reparaciones_menores,rep-017,simulado
+"el candado de la reja ta oxidado y no abre, ayuda",reparaciones_menores,rep-017,simulado_variante
+La pintura del techo tiene manchas y se está cayendo.,reparaciones_menores,rep-018,simulado
+"buen dia, la pintura del techo tiene manchas y se ta cayendo.",reparaciones_menores,rep-018,simulado_variante
+Hay que cambiar el vidrio roto de la ventana.,reparaciones_menores,rep-019,simulado
+hay q cambiar el vidrio roto de la ventana,reparaciones_menores,rep-019,simulado_variante
+La puerta del closet corrediza se salió del riel.,reparaciones_menores,rep-020,simulado
+"buen dia, la puerta del closet corrediza se salió del riel",reparaciones_menores,rep-020,simulado_variante
+Se partió la llave dentro de la cerradura.,reparaciones_menores,rep-021,simulado
+Se partio la yave dentro de la serradura,reparaciones_menores,rep-021,simulado_variante
+Quiero pintar las rejas de la casa porque están oxidadas.,reparaciones_menores,rep-022,simulado
+Quiero pintar las rejas de la casa porque estan oxidadas porfa,reparaciones_menores,rep-022,simulado_variante
+El zócalo de madera se despegó en el pasillo.,reparaciones_menores,rep-023,simulado
+el zócalo de madera se despegó en el pasillo,reparaciones_menores,rep-023,simulado_variante
+Necesito instalar una cortina con su barra en la sala.,reparaciones_menores,rep-024,simulado
+"nesesito instalar una cortina con su barra en la sala, ayuda",reparaciones_menores,rep-024,simulado_variante
+La mesa del comedor está coja y se tambalea.,reparaciones_menores,rep-025,simulado
+"buenas tardes, la mesa del comedor está coja y se tambalea",reparaciones_menores,rep-025,simulado_variante
+Hay comején en el marco de la puerta.,reparaciones_menores,rep-026,simulado
+Hay comején en el marco de la puerta,reparaciones_menores,rep-026,simulado_variante
+Quiero poner una cerradura de seguridad adicional.,reparaciones_menores,rep-027,simulado
+"epa, quiero poner una cerradura de seguridad adicional.",reparaciones_menores,rep-027,simulado_variante
+La puerta de la cocina se descuadró y pega con el marco.,reparaciones_menores,rep-028,simulado
+"epa, la puerta de la cocina se descuadro y pega con el marco",reparaciones_menores,rep-028,simulado_variante
+Hay un hueco en la pared donde estaba un clavo grande.,reparaciones_menores,rep-029,simulado
+ai un hueco en la pare donde estaba un clavo grande porfa,reparaciones_menores,rep-029,simulado_variante
+El techo de machihembrado tiene una tabla suelta.,reparaciones_menores,rep-030,simulado
+El techo de machihembrado tiene una tabla suelta ayuda,reparaciones_menores,rep-030,simulado_variante
+Necesito cambiar las bisagras de los gabinetes de la cocina.,reparaciones_menores,rep-031,simulado
+Necesito cambiar las bisagras de los gabinetes de la cocina,reparaciones_menores,rep-031,simulado_variante
+El cerrojo de la puerta trasera no encaja.,reparaciones_menores,rep-032,simulado
+epa el cerrojo de la puerta trasera no encaja gracias,reparaciones_menores,rep-032,simulado_variante
+Quiero pintar el cuarto del niño de otro color.,reparaciones_menores,rep-033,simulado
+Quiero pintar el cuarto del niño de otro color,reparaciones_menores,rep-033,simulado_variante
+Se cayó el pasamanos de la escalera.,reparaciones_menores,rep-034,simulado
+se cayó el pasamanos de la escalera,reparaciones_menores,rep-034,simulado_variante
+La puerta principal suena mucho al abrir y cerrar.,reparaciones_menores,rep-035,simulado
+la puerta principal suena mucho al abrir y cerrar,reparaciones_menores,rep-035,simulado_variante
+Hay que sellar las juntas de la ventana porque entra aire y polvo.,reparaciones_menores,rep-036,simulado
+ai que sellar las juntas de la ventana porque entra aire y polvo,reparaciones_menores,rep-036,simulado_variante
+Las sillas de madera están flojas y se mueven.,reparaciones_menores,rep-037,simulado
+Las sillas de madera están flojas y se mueven,reparaciones_menores,rep-037,simulado_variante
+Necesito hacer una copia de la llave de la puerta.,reparaciones_menores,rep-038,simulado
+necesito aser una copia de la yave de la puerta.,reparaciones_menores,rep-038,simulado_variante
+La reja de la ventana tiene un barrote suelto.,reparaciones_menores,rep-039,simulado
+la reja de la ventana tiene un barrote suelto q hago,reparaciones_menores,rep-039,simulado_variante
+Quiero instalar un estante en el cuarto de lavado.,reparaciones_menores,rep-040,simulado
+Quiero instalar un estante en el cuarto de lavado,reparaciones_menores,rep-040,simulado_variante
+La puerta del baño no tranca.,reparaciones_menores,rep-041,simulado
+"buen dia, la puerta del baño no tranca ayuda",reparaciones_menores,rep-041,simulado_variante
+El piso de parquet está levantado en una esquina.,reparaciones_menores,rep-042,simulado
+"buen dia, el piso de parquet está levantado en una esquina.",reparaciones_menores,rep-042,simulado_variante
+Hay que lijar y barnizar la puerta de madera.,reparaciones_menores,rep-043,simulado
+"Hay que lijar y barnizar la puerta de madera, necesito un tecnico",reparaciones_menores,rep-043,simulado_variante
+Se partió el picaporte de la ventana.,reparaciones_menores,rep-044,simulado
+"hola, se partio el picaporte de la ventana",reparaciones_menores,rep-044,simulado_variante
+La cerradura electrónica del portón no lee la tarjeta.,reparaciones_menores,rep-045,simulado
+"hola, la cerradura electronica del porton no lee la tarjeta porfa",reparaciones_menores,rep-045,simulado_variante
+Quiero colocar un espejo grande en el baño.,reparaciones_menores,rep-046,simulado
+quiero colocar un espejo grande en el baño,reparaciones_menores,rep-046,simulado_variante
+Las paredes del pasillo tienen marcas y hay que pintarlas.,reparaciones_menores,rep-047,simulado
+"las paredes del pasillo tienen marcas y hay q pintarlas, ayuda",reparaciones_menores,rep-047,simulado_variante
+Necesito arreglar la puerta del gabinete que se cayó.,reparaciones_menores,rep-048,simulado
+nesesito arreglar la puerta del gabinete que se cayó,reparaciones_menores,rep-048,simulado_variante
+La cerradura del portón está dura y cuesta girar la llave.,reparaciones_menores,rep-049,simulado
+"hola, la cerradura del porton esta dura y cuesta girar la llave.",reparaciones_menores,rep-049,simulado_variante
+El marco de la ventana de madera se está pudriendo.,reparaciones_menores,rep-050,simulado
+el marco de la ventana de madera se está pudriendo q hago,reparaciones_menores,rep-050,simulado_variante
+Se rompió la tabla de la cama y hay que reforzarla.,reparaciones_menores,rep-051,simulado
+Se rompió la tabla de la cama y ai que reforzarla q hago,reparaciones_menores,rep-051,simulado_variante
+Quiero instalar un protector de ventana nuevo.,reparaciones_menores,rep-052,simulado
+Quiero instalar un protector de ventana nuevo,reparaciones_menores,rep-052,simulado_variante
+Hay cerámicas sueltas en la pared del baño.,reparaciones_menores,rep-053,simulado
+"disculpe, hay cerámicas sueltas en la pared del baño, necesito un tecnico",reparaciones_menores,rep-053,simulado_variante
+La puerta del cuarto se cierra sola por el viento.,reparaciones_menores,rep-054,simulado
+La puerta del cuarto se cierra sola por el viento,reparaciones_menores,rep-054,simulado_variante
+Necesito cambiar la manilla de la puerta principal.,reparaciones_menores,rep-055,simulado
+"buenas tardes, nesesito cambiar la manilla de la puerta principal q hago",reparaciones_menores,rep-055,simulado_variante
+El closet tiene una repisa partida.,reparaciones_menores,rep-056,simulado
+"disculpe, el closet tiene una repisa partida",reparaciones_menores,rep-056,simulado_variante
+Quiero impermeabilizar y pintar la pared de la fachada.,reparaciones_menores,rep-057,simulado
+Quiero impermeabilizar y pintar la pared de la fachada urgente,reparaciones_menores,rep-057,simulado_variante
+La llave no gira en la cerradura de la puerta del cuarto.,reparaciones_menores,rep-058,simulado
+La llave no gira en la cerradura de la puerta del cuarto,reparaciones_menores,rep-058,simulado_variante
+Hay un hueco en la puerta de madera del baño.,reparaciones_menores,rep-059,simulado
+"buenas, ai un hueco en la puerta de madera del baño, ayuda",reparaciones_menores,rep-059,simulado_variante
+La escalera de madera cruje y tiene un escalón flojo.,reparaciones_menores,rep-060,simulado
+La escalera de madera cruje y tiene un escalon flojo q hago,reparaciones_menores,rep-060,simulado_variante
+Necesito instalar una puerta nueva en la cocina.,reparaciones_menores,rep-061,simulado
+Necesito instalar una puerta nueva en la cocina q hago,reparaciones_menores,rep-061,simulado_variante
+Se despegó el papel tapiz del cuarto.,reparaciones_menores,rep-062,simulado
+"Se despego el papel tapiz del cuarto, gracias",reparaciones_menores,rep-062,simulado_variante
+La reja corrediza del garaje se descarriló.,reparaciones_menores,rep-063,simulado
+la reja corrediza del garaje se descarriló porfa,reparaciones_menores,rep-063,simulado_variante
+Quiero arreglar la baranda del balcón que está floja.,reparaciones_menores,rep-064,simulado
+quiero arreglar la baranda del balcón q ta floja.,reparaciones_menores,rep-064,simulado_variante
+La pintura de la pared se está ampollando.,reparaciones_menores,rep-065,simulado
+"la pintura de la pare se ta ampollando, gracias",reparaciones_menores,rep-065,simulado_variante
+Hay que cambiar el cilindro de la cerradura por seguridad.,reparaciones_menores,rep-066,simulado
+"epa, ai que cambiar el cilindro de la serradura por seguridad, ayuda",reparaciones_menores,rep-066,simulado_variante
+El mueble de la cocina se está despegando de la pared.,reparaciones_menores,rep-067,simulado
+"epa, el mueble de la cocina se está despegando de la pared.",reparaciones_menores,rep-067,simulado_variante
+Necesito colocar un pasador en la puerta del patio.,reparaciones_menores,rep-068,simulado
+"hola, necesito colocar un pasador en la puerta del patio, ayuda",reparaciones_menores,rep-068,simulado_variante
+Quiero tapar las grietas del techo y pintarlo.,reparaciones_menores,rep-069,simulado
+"hola, quiero tapar las grietas del techo y pintarlo",reparaciones_menores,rep-069,simulado_variante
+"La puerta del closet no abre, se trabó la cerradura.",reparaciones_menores,rep-070,simulado
+La puerta del closet no abre se trabo la cerradura,reparaciones_menores,rep-070,simulado_variante
+Se partió una pata del escritorio de madera.,reparaciones_menores,rep-071,simulado
+"hola, se partio una pata del escritorio de madera",reparaciones_menores,rep-071,simulado_variante
+Hay que lijar la puerta porque no cierra bien.,reparaciones_menores,rep-072,simulado
+ai que lijar la puerta porque no cierra bien urgente,reparaciones_menores,rep-072,simulado_variante
+Quiero instalar un perchero en la entrada.,reparaciones_menores,rep-073,simulado
+"Quiero instalar un perchero en la entrada, gracias",reparaciones_menores,rep-073,simulado_variante
+La ventana corrediza está atascada.,reparaciones_menores,rep-074,simulado
+"epa, la ventana corrediza esta atascada.",reparaciones_menores,rep-074,simulado_variante
+Se cayó el yeso del techo en una esquina.,reparaciones_menores,rep-075,simulado
+"buenas, se cayó el yeso del techo en una esquina",reparaciones_menores,rep-075,simulado_variante
+Necesito pintar las puertas de la casa.,reparaciones_menores,rep-076,simulado
+nesesito pintar las puertas de la casa urgente,reparaciones_menores,rep-076,simulado_variante
+El cerrojo del portón peatonal está trabado.,reparaciones_menores,rep-077,simulado
+el cerrojo del portón peatonal ta trabado.,reparaciones_menores,rep-077,simulado_variante
+Quiero hacer un mueble de madera para la tele.,reparaciones_menores,rep-078,simulado
+"Quiero hacer un mueble de madera pa la tele, gracias",reparaciones_menores,rep-078,simulado_variante
+La puerta de la entrada tiene la madera agrietada.,reparaciones_menores,rep-079,simulado
+La puerta de la entrada tiene la madera agrietada,reparaciones_menores,rep-079,simulado_variante
+Hay que cambiar el riel de la cortina que se cayó.,reparaciones_menores,rep-080,simulado
+ai que cambiar el riel de la cortina que se cayó,reparaciones_menores,rep-080,simulado_variante
+Se rompió el vidrio de la puerta del balcón.,reparaciones_menores,rep-081,simulado
+"disculpe, se rompió el vidrio de la puerta del balcón",reparaciones_menores,rep-081,simulado_variante
+Necesito arreglar las gavetas del escritorio que se salen.,reparaciones_menores,rep-082,simulado
+"epa, necesito arreglar las gavetas del escritorio que se salen q hago",reparaciones_menores,rep-082,simulado_variante
+Quiero instalar una cerradura con clave en la oficina.,reparaciones_menores,rep-083,simulado
+Quiero instalar una serradura con clave en la oficina,reparaciones_menores,rep-083,simulado_variante
+El friso de la fachada se está cayendo a pedazos.,reparaciones_menores,rep-084,simulado
+"disculpe, el friso de la fachada se está cayendo a pedazos, necesito un tecnico",reparaciones_menores,rep-084,simulado_variante
+La puerta del cuarto está desnivelada y queda abierta sola.,reparaciones_menores,rep-085,simulado
+la puerta del cuarto esta desnivelada y queda abierta sola.,reparaciones_menores,rep-085,simulado_variante
+Hay que cambiar los tornillos de las bisagras porque están flojos.,reparaciones_menores,rep-086,simulado
+"buenas tardes, ai q cambiar los tornillos de las bisagras xq están flojos q hago",reparaciones_menores,rep-086,simulado_variante
+Necesito pintar el muro del patio.,reparaciones_menores,rep-087,simulado
+"buen dia, necesito pintar el muro del patio, ayuda",reparaciones_menores,rep-087,simulado_variante
+La cerradura del gabinete de la cocina no cierra con la llave.,reparaciones_menores,rep-088,simulado
+La serradura del gabinete de la cosina no cierra con la llave necesito un tecnico,reparaciones_menores,rep-088,simulado_variante
+Quiero fijar a la pared un estante de libros que se puede caer.,reparaciones_menores,rep-089,simulado
+Quiero fijar a la pared un estante de libros q se puede caer,reparaciones_menores,rep-089,simulado_variante
+Se partió el marco de la puerta cuando la forzaron.,reparaciones_menores,rep-090,simulado
+"Se partió el marco de la puerta cuando la forzaron, gracias",reparaciones_menores,rep-090,simulado_variante
+La puerta de hierro está oxidada y cuesta moverla.,reparaciones_menores,rep-091,simulado
+"disculpe, la puerta de hierro está oxidada y cuesta moverla, gracias",reparaciones_menores,rep-091,simulado_variante
+Hay que reparar el piso de madera que está rayado.,reparaciones_menores,rep-092,simulado
+"epa, hay q reparar el piso de madera que ta rayado urgente",reparaciones_menores,rep-092,simulado_variante
+Necesito abrir una puerta que se quedó cerrada con seguro.,reparaciones_menores,rep-093,simulado
+"hola, nesesito abrir una puerta que se quedó cerrada con seguro porfa",reparaciones_menores,rep-093,simulado_variante
+Quiero instalar molduras en el techo de la sala.,reparaciones_menores,rep-094,simulado
+"buen dia, quiero instalar molduras en el techo de la sala.",reparaciones_menores,rep-094,simulado_variante
+La puerta del closet se salió de las bisagras.,reparaciones_menores,rep-095,simulado
+La puerta del closet se salió de las bisagras q hago,reparaciones_menores,rep-095,simulado_variante
+Se partieron varias tablillas de la persiana de madera.,reparaciones_menores,rep-096,simulado
+disculpe se partieron varias tablillas de la persiana de madera necesito un tecnico,reparaciones_menores,rep-096,simulado_variante
+Necesito masillar y pintar la pared donde quité un mueble.,reparaciones_menores,rep-097,simulado
+"buenas tardes, necesito masillar y pintar la pared donde quité un mueble q hago",reparaciones_menores,rep-097,simulado_variante
+La puerta del patio no cierra con llave.,reparaciones_menores,rep-098,simulado
+"hola, la puerta del patio no cierra con llave urgente",reparaciones_menores,rep-098,simulado_variante
+Quiero cambiar el tirador de las gavetas de la cocina.,reparaciones_menores,rep-099,simulado
+"Quiero cambiar el tirador de las gavetas de la cocina, ayuda",reparaciones_menores,rep-099,simulado_variante
+La puerta del garaje de madera se está desarmando.,reparaciones_menores,rep-100,simulado
+buenas tardes la puerta del garaje de madera se ta desarmando.,reparaciones_menores,rep-100,simulado_variante
