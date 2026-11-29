@@ -102,9 +102,3 @@ with result_column:
             ui.unavailable_card("El modelo todavía no está entrenado. Ejecuta: python -m fixit.classifier.train"),
             unsafe_allow_html=True,
         )
-    else:
-        if prediction is not None and prediction.is_conclusive:
-            with st.container(key="fx_handoff"):
-                if st.button("Estimar el precio de este servicio", key="fx_to_estimator"):
-                    st.session_state[ui.SUGGESTED_CATEGORY_KEY] = prediction.category
-                    st.switch_page("views/estimator.py")

@@ -32,7 +32,6 @@ RESULT_KEY = "est_result"
 ERROR_KEY = "est_error"
 RUN_KEY = "est_run"
 EXAMPLE_KEY = "est_example"
-PREFILLED_KEY = "est_prefilled_category"
 
 DEFAULT_COMPLEXITY = "media"
 DEFAULT_URGENCY = "normal"
@@ -56,11 +55,10 @@ def example_estimate(category: str, repair_type: str, complexity: str, urgency: 
     return load_estimator().estimate(ServiceRequest(category, repair_type, complexity, urgency, duration))
 
 
-def pick_example(category: str | None = None) -> None:
+def pick_example() -> None:
     current = st.session_state.get(EXAMPLE_KEY)
     options = [example for example in ui.EXAMPLE_SERVICES if example != current]
-    same_category = [example for example in options if example.category == category]
-    st.session_state[EXAMPLE_KEY] = random.choice(same_category or options)
+    st.session_state[EXAMPLE_KEY] = random.choice(options)
 
 
 def next_run() -> None:
@@ -113,18 +111,7 @@ def reset() -> None:
     st.session_state[DURATION_KEY] = None
     st.session_state[RESULT_KEY] = None
     st.session_state[ERROR_KEY] = None
-    st.session_state[PREFILLED_KEY] = None
 
-
-suggested = st.session_state.pop(ui.SUGGESTED_CATEGORY_KEY, None)
-if suggested in CATEGORIES:
-    st.session_state[CATEGORY_KEY] = suggested
-    st.session_state[REPAIR_KEY] = None
-    st.session_state[DURATION_KEY] = None
-    st.session_state[RESULT_KEY] = None
-    st.session_state[ERROR_KEY] = None
-    st.session_state[PREFILLED_KEY] = suggested
-    pick_example(suggested)
 
 for key, default in (
     (CATEGORY_KEY, None),
@@ -145,20 +132,16 @@ with form_column:
         unsafe_allow_html=True,
     )
     with st.container(key="fx_estimator_form"):
-        prefilled = st.session_state.get(CATEGORY_KEY) is not None and (
-            st.session_state.get(CATEGORY_KEY) == st.session_state.get(PREFILLED_KEY)
-        )
         category_column, repair_column = st.columns(2, gap="medium")
         with category_column:
             category = st.selectbox(
-                "Categoría (sugerida)" if prefilled else "Categoría",
+                "Categoría",
                 options=CATEGORIES,
                 format_func=CATEGORY_NAMES.get,
                 placeholder="Selecciona una categoría",
                 key=CATEGORY_KEY,
                 on_change=on_category_change,
                 filter_mode=None,
-                help="Precargada con la especialidad que sugirió el clasificador." if prefilled else None,
             )
         with repair_column:
             repair_type = st.selectbox(

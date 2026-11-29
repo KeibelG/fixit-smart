@@ -133,10 +133,6 @@ Además se comparó el modelo contra la regla de precios, sin ruido, en las **3.
 - El backend vuelve a validar todo: si llegara una entrada fuera de rango, la rechaza con un aviso en lugar de inventar un precio.
 - Si el modelo no está disponible o devuelve un valor negativo o no finito, la interfaz lo avisa y no muestra ningún precio (RF-09).
 
-### Integración con el clasificador
-
-Cuando el clasificador da un resultado concluyente, aparece el botón "Estimar el precio de este servicio". Al pulsarlo, se abre el estimador con la categoría precargada, que el usuario puede cambiar (RF-08).
-
 ## Interfaz
 
 La interfaz está hecha con Streamlit siguiendo las referencias de diseño ([clasificador](docs/interfaz-referencia-clasificador.png) y [estimador](docs/interfaz-referencia-estimador.png)), con la identidad visual de FixIt y un efecto de vidrio. Se adapta a computadora, tablet y móvil.

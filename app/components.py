@@ -14,8 +14,6 @@ RUNTIME_SCRIPT_PATH = APP_DIR / "assets" / "runtime.js"
 LOGO_URL = "app/static/logo.png"
 FAVICON_PATH = APP_DIR / "static" / "favicon.ico"
 
-SUGGESTED_CATEGORY_KEY = "suggested_category"
-
 EXAMPLE_REQUESTS: tuple[str, ...] = (
     "Mi lavadora enciende, pero no centrifuga.",
     "La nevera dejó de enfriar desde ayer.",

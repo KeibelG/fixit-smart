@@ -109,18 +109,6 @@ def test_new_estimate_resets_the_form() -> None:
     assert "Resultado de ejemplo" in rendered_html(app)
 
 
-def test_classifier_category_is_prefilled_in_the_estimator() -> None:
-    app = AppTest.from_file(str(APP_PATH), default_timeout=60)
-    app.run()
-    app.text_area(key="request_text").set_value("La nevera dejó de enfriar desde ayer.")
-    button(app, "Analizar solicitud").click().run()
-    button(app, "Estimar el precio de este servicio").click().run()
-    assert not app.exception
-    assert app.session_state["est_category"] == "electrodomesticos"
-    assert app.session_state["est_example"].category == "electrodomesticos"
-    assert app.selectbox(key="est_category").label == "Categoría (sugerida)"
-
-
 def test_duration_options_follow_the_repair_type() -> None:
     app = fill(open_estimator(), "electricidad", "interruptor", None)
     assert app.selectbox(key="est_duration").options == ["15 min", "30 min", "45 min", "1 h"]

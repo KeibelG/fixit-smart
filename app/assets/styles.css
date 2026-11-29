@@ -723,23 +723,6 @@ button[data-testid="stBaseButton-secondary"]:focus-visible {
   color: var(--fx-navy);
 }
 
-.st-key-fx_handoff {
-  margin-top: 6px;
-}
-
-.st-key-fx_handoff .stButton {
-  margin-top: 0;
-}
-
-.st-key-fx_handoff .stButton > button {
-  min-height: 54px;
-  padding: 0 28px;
-}
-
-.st-key-fx_handoff .stButton > button p {
-  font-size: 19px !important;
-}
-
 [data-testid="stSelectboxVirtualDropdown"] {
   border: 1px solid #E4E7EC !important;
   border-radius: 10px !important;
