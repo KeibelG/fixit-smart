@@ -1,0 +1,25 @@
+{
+  "dataset_sha256": "1dcf87b4e2cc8dc666a3226a4c78c3e7775275c5822d937f6e3787520e52b511",
+  "split_sizes": {
+    "train": 602,
+    "validation": 130,
+    "test": 126
+  },
+  "epochs_run": 26,
+  "best_epoch": 21,
+  "best_val_loss": 0.3735,
+  "best_val_accuracy": 0.8692,
+  "hyperparameters": {
+    "seed": 42,
+    "max_tokens": 5000,
+    "sequence_length": 40,
+    "embedding_dim": 64,
+    "dense_units": 32,
+    "dropout_rate": 0.2,
+    "learning_rate": 0.001,
+    "max_epochs": 30,
+    "batch_size": 32,
+    "early_stopping_patience": 5
+  },
+  "tensorflow_version": "2.21.0"
+}

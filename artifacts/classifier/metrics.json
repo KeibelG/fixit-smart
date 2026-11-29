@@ -1,0 +1,142 @@
+{
+  "test": {
+    "samples": 126,
+    "accuracy": 0.8651,
+    "f1_macro": 0.8626,
+    "per_class": {
+      "plomeria": {
+        "precision": 0.9286,
+        "recall": 0.8667,
+        "f1": 0.8966,
+        "support": 30
+      },
+      "electricidad": {
+        "precision": 0.8846,
+        "recall": 0.7667,
+        "f1": 0.8214,
+        "support": 30
+      },
+      "electrodomesticos": {
+        "precision": 0.9444,
+        "recall": 0.9444,
+        "f1": 0.9444,
+        "support": 36
+      },
+      "reparaciones_menores": {
+        "precision": 0.7222,
+        "recall": 0.8667,
+        "f1": 0.7879,
+        "support": 30
+      }
+    }
+  },
+  "validation": {
+    "samples": 130,
+    "accuracy": 0.8692,
+    "f1_macro": 0.8714,
+    "per_class": {
+      "plomeria": {
+        "precision": 0.9655,
+        "recall": 0.9333,
+        "f1": 0.9492,
+        "support": 30
+      },
+      "electricidad": {
+        "precision": 0.8667,
+        "recall": 0.8125,
+        "f1": 0.8387,
+        "support": 32
+      },
+      "electrodomesticos": {
+        "precision": 0.8857,
+        "recall": 0.8158,
+        "f1": 0.8493,
+        "support": 38
+      },
+      "reparaciones_menores": {
+        "precision": 0.7778,
+        "recall": 0.9333,
+        "f1": 0.8485,
+        "support": 30
+      }
+    }
+  },
+  "threshold": {
+    "current": 0.6,
+    "validation_analysis": [
+      {
+        "threshold": 0.5,
+        "coverage": 0.9538,
+        "accuracy_when_conclusive": 0.8952,
+        "errors_flagged": 4,
+        "errors_total": 17
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.8846,
+        "accuracy_when_conclusive": 0.913,
+        "errors_flagged": 7,
+        "errors_total": 17
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.8,
+        "accuracy_when_conclusive": 0.9615,
+        "errors_flagged": 13,
+        "errors_total": 17
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.7385,
+        "accuracy_when_conclusive": 0.9792,
+        "errors_flagged": 15,
+        "errors_total": 17
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.6231,
+        "accuracy_when_conclusive": 1.0,
+        "errors_flagged": 17,
+        "errors_total": 17
+      }
+    ],
+    "test_with_domain_check": {
+      "coverage": 0.873,
+      "accuracy_when_conclusive": 0.9182,
+      "errors_flagged": 8,
+      "errors_total": 17
+    }
+  },
+  "latency_ms": 1.61,
+  "independent": {
+    "samples": 68,
+    "accuracy": 0.8529,
+    "f1_macro": 0.8548,
+    "per_class": {
+      "plomeria": {
+        "precision": 0.875,
+        "recall": 0.8235,
+        "f1": 0.8485,
+        "support": 17
+      },
+      "electricidad": {
+        "precision": 0.7895,
+        "recall": 0.8824,
+        "f1": 0.8333,
+        "support": 17
+      },
+      "electrodomesticos": {
+        "precision": 0.7778,
+        "recall": 0.8235,
+        "f1": 0.8,
+        "support": 17
+      },
+      "reparaciones_menores": {
+        "precision": 1.0,
+        "recall": 0.8824,
+        "f1": 0.9375,
+        "support": 17
+      }
+    }
+  }
+}
