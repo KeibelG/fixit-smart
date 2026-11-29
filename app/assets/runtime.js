@@ -23,6 +23,7 @@
   let current = null;
   let observed = null;
   let pendingName = null;
+  let pendingTimer = null;
   const resizeObserver = new ResizeObserver(() => syncToActive(false));
 
   const ensureIndicator = () => {
@@ -51,17 +52,30 @@
     };
   };
 
-  const moveTo = (target, animate) => {
+  // Start from wherever the line is drawn right now, even mid-animation, so a
+  // new target never makes it jump.
+  const visibleTransform = (bar) => {
+    const value = getComputedStyle(bar).transform;
+    return value && value !== "none" ? value : transformFor(current);
+  };
+
+  const moveTo = (target, animation) => {
     const bar = ensureIndicator();
     bar.style.top = target.top + "px";
     bar.style.height = target.height + "px";
     const to = transformFor(target);
-    if (animate && current && current.name !== target.name && !reduceMotion) {
-      bar.getAnimations().forEach((animation) => animation.cancel());
-      bar.animate([{ transform: transformFor(current) }, { transform: to }], { duration, easing: ease });
+    if (animation && current && !reduceMotion) {
+      const from = visibleTransform(bar);
+      bar.getAnimations().forEach((running) => running.cancel());
+      bar.animate([{ transform: from }, { transform: to }], { duration: animation, easing: ease });
     }
     bar.style.transform = to;
     current = target;
+  };
+
+  const settle = () => {
+    pendingName = null;
+    clearTimeout(pendingTimer);
   };
 
   const syncToActive = (animate) => {
@@ -76,13 +90,17 @@
     }
     const target = measure(active);
     if (!target) return;
-    if (pendingName === target.name) {
-      pendingName = null;
-      const aligned = current && Math.abs(current.left - target.left) < 1 && Math.abs(current.width - target.width) < 1;
-      if (!aligned) moveTo(target, false);
+    const aligned = current && Math.abs(current.left - target.left) < 1 && Math.abs(current.width - target.width) < 1;
+    if (pendingName) {
+      // While navigating, Streamlit may briefly redraw the old page: ignore it.
+      if (target.name !== pendingName) return;
+      settle();
+      if (!aligned) moveTo(target, 220);
       return;
     }
-    moveTo(target, animate);
+    if (aligned) return;
+    const switched = current && current.name !== target.name;
+    moveTo(target, animate && switched ? duration : 0);
   };
 
   document.addEventListener(
@@ -93,7 +111,12 @@
       const target = measure(link.querySelector("p") || link);
       if (!target) return;
       pendingName = target.name;
-      moveTo(target, true);
+      clearTimeout(pendingTimer);
+      pendingTimer = setTimeout(() => {
+        settle();
+        syncToActive(false);
+      }, 3000);
+      moveTo(target, duration);
     },
     true,
   );
@@ -139,7 +162,10 @@
     attributes: true,
     attributeFilter: ["class", "data-amount", "data-run"],
   });
-  window.addEventListener("resize", () => syncToActive(false));
+  window.addEventListener("resize", () => {
+    settle();
+    syncToActive(false);
+  });
   if (document.fonts) document.fonts.ready.then(() => syncToActive(false));
   refresh();
 })();
